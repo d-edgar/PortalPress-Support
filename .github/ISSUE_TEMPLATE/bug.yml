@@ -1,0 +1,29 @@
+name: Report a bug
+description: Tell us what went wrong in Portal Press for WoW Forever.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please [check existing reports](https://github.com/d-edgar/PortalPress-Support/issues?q=is%3Aissue) first. If you see the same problem, add details there.
+
+        **Reports are public.** Remove player names, private chat and account details from text and images. Please do not attach saved settings or full logs.
+  - type: textarea
+    id: report
+    attributes:
+      label: What happened?
+      description: In Portal Press, expand the panel and open Settings → Report a bug. Copy the template with Ctrl+C or Cmd+C, paste it here and complete the last three lines. If the panel won't open, share what you know.
+      placeholder: |
+        Portal Press version, WUBER version and crew role
+        WoW Forever version and build
+        Steps to reproduce
+        Expected result
+        Actual result
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshot or error message
+      description: Optional. Crop the screenshot or paste just the relevant error lines.

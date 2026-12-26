@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+<title>Portal Press</title>
+<defs>
+  <radialGradient id="night" cx="43%" cy="40%" r="76%">
+    <stop stop-color="#462576"/><stop offset=".64" stop-color="#14112f"/><stop offset="1" stop-color="#080818"/>
+  </radialGradient>
+  <linearGradient id="rim" x1="0" x2=".45" y1="0" y2="1">
+    <stop stop-color="#fff5ff"/><stop offset=".33" stop-color="#d3a6ff"/><stop offset=".65" stop-color="#a467ff"/><stop offset="1" stop-color="#6440e6"/>
+  </linearGradient>
+  <linearGradient id="cone" x1="0" x2=".18" y1=".1" y2="1">
+    <stop stop-color="#eaffff"/><stop offset=".46" stop-color="#7cfbef"/><stop offset=".78" stop-color="#30d7e0"/><stop offset="1" stop-color="#0d8ec3"/>
+  </linearGradient>
+  <linearGradient id="mouth" x1="0" y1="0" x2="1" y2=".3">
+    <stop stop-color="#080e2d"/><stop offset="1" stop-color="#354783"/>
+  </linearGradient>
+  <linearGradient id="spark" x1="0" y1="0" x2="1" y2=".9">
+    <stop stop-color="#fffbcb"/><stop offset="1" stop-color="#ffba39"/>
+  </linearGradient>
+  <path id="star" d="M0 -23 Q3 -4 18 0 Q3 4 0 23 Q-3 4 -18 0 Q-3 -4 0 -23Z"/>
+</defs>
+<path fill="url(#night)" d="M0 0H400V400H0Z"/>
+<g transform="translate(188 205) rotate(25)">
+  <ellipse rx="130" ry="165" stroke="#7844fb" opacity=".19" stroke-width="38" fill="none"/>
+  <ellipse rx="130" ry="165" stroke="#8952ec" opacity=".36" stroke-width="26" fill="#2c1a58"/>
+  <ellipse rx="130" ry="165" stroke="url(#rim)" stroke-width="13" fill="none"/>
+  <ellipse rx="115" ry="149" stroke="#a475ff" stroke-width="3" opacity=".6" fill="none"/>
+  <path d="M-139 57 Q-163 -105 -46 -166 M54 153 Q134 115 148 -1" stroke="#a278ff" fill="none" stroke-width="4" stroke-linecap="round" />
+</g>
+<g fill="#d6baff">
+  <use href="#star" transform="translate(49 101) scale(.48)"/><use href="#star" transform="translate(120 90) scale(.96)"/>
+  <use href="#star" transform="translate(312 302) scale(.77)"/><use href="#star" transform="translate(220 315) scale(.5)"/>
+  <circle cx="63" cy="344" r="3"/><circle cx="183" cy="70" r="4"/><circle cx="338" cy="69" r="3"/>
+  <circle cx="273" cy="325" r="3"/><circle cx="341" cy="265" r="3"/><circle cx="114" cy="136" r="3"/>
+</g>
+<g transform="rotate(-15 197 205)" stroke="#150f34" stroke-width="11" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M95 227 L102 304 Q103 317 117 315 L144 313 Q154 311 148 300 L137 278 L134 231Z" fill="url(#cone)"/>
+  <path d="M103 253 L134 253 L136 266 L105 270Z" fill="#0a6394" stroke="none"/>
+  <path d="M108 172 Q90 171 78 179 Q61 189 61 205 Q61 234 92 239 L139 239 Q187 239 255 284 L255 126 Q184 172 139 172Z" fill="url(#cone)"/>
+  <path d="M138 218 Q188 218 253 249 L250 274 Q183 234 138 233Z" fill="#1587ba" opacity=".75" stroke="none"/>
+  <path d="M146 185 Q188 184 234 156" fill="none" stroke="white" stroke-width="6" opacity=".85"/>
+  <rect x="108" y="167" width="27" height="77" rx="9" fill="url(#spark)" stroke-width="8"/>
+  <ellipse cx="260" cy="205" rx="32" ry="82" fill="url(#mouth)"/>
+  <ellipse cx="260" cy="205" rx="28" ry="78" stroke="url(#cone)" stroke-width="12" fill="none"/>
+  <path d="M247 185 Q282 203 247 225 Q241 205 247 185Z" fill="#68e7ef" stroke="none"/>
+  <g stroke-width="13" stroke="#ffcf53"><path d="M322 165 L346 147 M328 205 L366 205 M322 245 L346 263"/></g>
+</g>
+<use href="#star" fill="url(#spark)" transform="translate(368 80) scale(.7)"/>
+<use href="#star" fill="#fdfbff" transform="translate(82 287) scale(.8)"/>
+</svg>

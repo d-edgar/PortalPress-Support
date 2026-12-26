@@ -1,0 +1,23 @@
+name: Request a feature
+description: Suggest an improvement to Portal Press.
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        [Check existing requests](https://github.com/d-edgar/PortalPress-Support/issues?q=is%3Aissue+label%3Aenhancement) before posting. Requests are public, so please leave out player names and private chat.
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you trying to do?
+      description: Which part of advertising, crew setup or the Portal Press panel could be easier?
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: How would you like it to work?
+      description: A short example from a captain or advertiser's point of view is helpful.
+    validations:
+      required: true
