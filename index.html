@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Portal Press — Ads for WUBER · Setup &amp; support</title>
-  <meta name="description" content="Set up Portal Press for World of Warcraft Forever, pair your WUBER crew, troubleshoot summon ads, report a bug or request a feature.">
+  <meta name="description" content="Set up Portal Press 1.2.2 for World of Warcraft Forever. Post WUBER ads, invite a saved crew, promote raid assistants and customize thank-you replies.">
   <meta name="theme-color" content="#0b0c18">
   <meta property="og:title" content="Portal Press — Ads for WUBER">
-  <meta property="og:description" content="Setup, troubleshooting and feedback for the World of Warcraft Forever add-on.">
+  <meta property="og:description" content="Learn how to advertise WUBER summons, set up your raid and personalize replies to riders in Portal Press 1.2.2.">
   <meta property="og:image" content="https://d-edgar.github.io/PortalPress-Support/assets/portal.webp">
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="site.css">
-  <script src="site.js" defer></script>
+  <link rel="stylesheet" href="site.css?v=1.2.2">
+  <script src="site.js?v=1.2.2" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#guide">Skip to setup</a>
@@ -39,11 +39,12 @@
       <div class="wrap">
         <p class="kicker">World of Warcraft Forever</p>
         <h1 id="title">Portal <span>Press</span></h1>
-        <p class="intro">Advertise WUBER summons from any paired character. Preview the captain’s live destination and fare, then click a channel to post.</p>
+        <p class="intro">Advertise WUBER summons from any paired character. Get your crew into a raid and give riders a personal reply when they say thanks.</p>
         <div class="actions">
           <a class="button primary" href="#guide">Get started <svg aria-hidden="true"><use href="#arrow"/></svg></a>
           <a class="button" href="https://github.com/d-edgar/PortalPress-Support/issues/new?template=feature.yml"><svg aria-hidden="true"><use href="#idea"/></svg>Request a feature</a>
         </div>
+        <p class="updates"><b>New in 1.2.2</b> <a href="#crews">Saved crews</a> <a href="#replies">Thank-you replies</a></p>
       </div>
     </section>
     <section id="guide" class="wrap split">
@@ -53,11 +54,11 @@
         <ol>
           <li>
             <h3>Enable both add-ons</h3>
-            <p>Enable <a href="https://www.curseforge.com/wow/addons/wuber">WUBER</a> on the captain and each advertiser. Enable Portal Press on the characters that post ads.</p>
+            <p>Enable <a href="https://www.curseforge.com/wow/addons/wuber">WUBER</a> on the captain and each advertiser. Enable Portal Press on each character that posts ads or replies to riders, and on the captain to manage <a href="#crews">saved crews</a>.</p>
           </li>
           <li>
             <h3>Pair your crew in WUBER</h3>
-            <p>Have the captain lead the group, select only the captain under <b>Who summons?</b> and open <b>Sell summons</b> with two paired helpers nearby.</p>
+            <p>Have the captain lead the group, select only the captain under <b>Who summons?</b> and open <b>Sell summons</b> with two paired helpers nearby. Enable WUBER auto-invites on your advertisers.</p>
           </li>
           <li>
             <h3>Pick your channels</h3>
@@ -80,17 +81,62 @@
           <button aria-pressed="false" data-view="report">Bug report</button>
         </div>
         <figure>
-          <div class="screen"><img id="preview" src="assets/main.png" alt="Expanded Portal Press panel with a 3g Nighthaven offer and four channel timers" width="480" height="413"></div>
-          <figcaption>Portal Press 1.1.2 <span>·</span> Preview with sample data</figcaption>
+          <div class="screen"><img id="preview" src="assets/main.png?v=1.2.2" alt="Expanded captain panel with Crews, Settings and four advertising channels" width="480" height="413"></div>
+          <figcaption>Portal Press 1.2.2 <span>·</span> Preview with sample data</figcaption>
         </figure>
       </div>
+    </section>
+    <section id="crews" class="wrap split feature" aria-labelledby="crew-title">
+      <div>
+        <p class="kicker">Captain · Crews</p>
+        <h2 id="crew-title">Set up your raid</h2>
+        <p>Save a roster for each group you play with. Your evening crew can summon to Nighthaven one day and Everlook the next.</p>
+        <ol>
+          <li>
+            <h3>Save up to eight names</h3>
+            <p>On your captain, expand Portal Press and open <b>Crews</b>. Name the crew, then choose <b>Pick from WUBER</b> or enter full character names. Leave yourself out and click <b>Save crew</b>.</p>
+          </li>
+          <li>
+            <h3>Invite missing → Convert to Raid</h3>
+            <p>Select your crew and click <b>Invite missing</b>. Keep the panel open while invites go out. Once someone joins, click <b>Convert to Raid</b>. If the party filled up, use <b>Invite missing</b> again.</p>
+          </li>
+          <li>
+            <h3>Promote Crew</h3>
+            <p>Hover to check the names. Click to make online members of the selected crew raid assistants. Portal Press checks the roster so you can retry missed promotions or promote a late arrival.</p>
+          </li>
+        </ol>
+        <a class="text-link" href="#pairings">How do WUBER pairings work? <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <figure class="showcase">
+        <a href="assets/crews.png"><img loading="lazy" src="assets/crews.png" width="480" height="464" alt="Example saved crew with all three members grouped, the raid formed and Promote Crew available"></a>
+        <figcaption>Saved crews <span>·</span> Sample roster</figcaption>
+      </figure>
+    </section>
+    <section id="replies" class="wrap split feature" aria-labelledby="reply-title">
+      <div>
+        <p class="kicker">Captain · Messenger · Helpers</p>
+        <h2 id="reply-title">Make replies your own</h2>
+        <p><b>Thank-you replies are on by default.</b> Only the character who receives a rider’s whisper answers it. Open <b>Settings → Thank-you replies</b> on that character to change the wording or turn replies off.</p>
+        <dl class="exchange">
+          <dt>Rider</dt><dd>TY, sir!</dd>
+          <dt>2 seconds later</dt><dd>&lt;3 of course!</dd>
+        </dl>
+        <h3>Choose which whispers count</h3>
+        <p>Separate phrases with commas. Try <code>ty, tyty, tysm, thank you kindly</code>. Add <code>sir</code> to <b>Optional endings</b> and both “TY!” and “ty, sir!” match. A longer message like “ty, can you wait?” won’t trigger the default reply.</p>
+        <p>Clear the endings to match only the listed phrases. <b>Reset phrases</b> restores both lists and keeps your reply. Click <b>Save</b> to apply changes.</p>
+        <p>Each character answers at most once per rider every two minutes, during a ride or up to two minutes after it ends.</p>
+      </div>
+      <figure class="showcase">
+        <a href="assets/thanks.png"><img loading="lazy" src="assets/thanks.png" width="480" height="546" alt="Thank-you replies settings with the reply, comma-separated phrases, optional endings and Reset phrases button"></a>
+        <figcaption>Thank-you replies <span>·</span> Default settings</figcaption>
+      </figure>
     </section>
     <section id="story" class="wrap split" aria-labelledby="story-title">
       <div>
         <p class="kicker">A note from the warlock</p>
         <h2 id="story-title">Why I built Portal Press</h2>
-        <p>Before WUBER was announced, I built a little summoning add-on for my own warlock. I didn’t log every trip while I was tinkering with it, but I’d put my total at just over <b>4,000 summons</b>.</p>
-        <p>When WUBER took off, I was happy to let it handle bookings. I still wanted my ads to sound like me, so I took the ad tools from that first project and built Portal Press.</p>
+        <p>Before WUBER was announced, I built a little summoning add-on called FelFare for my own warlock. I didn’t log every trip while I was tinkering with it, but I’d put my total at just over <b>4,000 summons</b>.</p>
+        <p>When WUBER took off, I was happy to let it handle bookings. I still wanted my ads to sound like me, so I took the ad tools from FelFare and built Portal Press. In 1.2.2 I brought over two more favorites, saved crews and thank-you replies.</p>
       </div>
       <div>
         <p>My warlock and two clickers might be in Nighthaven. Sometimes I run a fourth account so my messenger can post in Trade from Stormwind. With different layers and channels in the mix, someone who missed the ad in town might catch a clicker’s post in LFG.</p>
@@ -105,6 +151,17 @@
         <a class="text-link" href="https://github.com/d-edgar/PortalPress-Support/issues">Browse existing issues <svg aria-hidden="true"><use href="#out"/></svg></a>
       </div>
       <div class="questions">
+        <details id="pairings"><summary>Does switching crews change my WUBER pairings?</summary>
+          <p>No. Selecting, editing or deleting a saved crew leaves pairings alone. For a new helper, choose <b>Crews → Review WUBER</b>, check the names under <b>Request pairing</b> and click <b>Apply changes</b>. Have each helper accept in WUBER before inviting them.</p>
+          <p><b>Unpair from WUBER</b> starts unchecked. Unpairing leaves the character in your WoW group, but they may have to accept a new pairing to return. If WUBER lists another warlock under <b>Who summons?</b>, choose <b>Captain only</b> in the review.</p>
+        </details>
+        <details><summary>Why can’t I convert or promote my crew?</summary>
+          <p>Open <a href="#crews">Crews</a> on the captain, save any edits and make sure you lead the group. Wait until at least one person joins before converting. Promotion requires a raid and an online member of the selected crew who still needs assistant. Both actions wait until you’re out of combat and outside instance groups.</p>
+        </details>
+        <details><summary>Why didn’t a thank-you get a reply?</summary>
+          <p>Check <a href="#replies">Thank-you replies</a> on the character who received the whisper. Replies pause when WUBER sales are closed or paused, WUBER whispers are off, or chat is restricted. They also skip combat, instance groups and blocked riders.</p>
+          <p>The whole whisper must match a phrase, with or without an optional ending. A second thank-you from the same rider within two minutes stays quiet.</p>
+        </details>
         <details><summary>Why are my ads paused?</summary>
           <p>Hover over a channel to see the reason. Check that the captain leads the group, has an open WUBER offer and has two paired helpers nearby. If the price or destination just changed, wait for the updated offer and check the preview again.</p>
         </details>
@@ -120,11 +177,11 @@
           <p>If you closed it with the X, it stays closed. Click the Portal Press minimap icon or type <code>/portalpress</code>. If the command does nothing, check that both add-ons are enabled on this character.</p>
         </details>
         <details><summary>Does the captain need Portal Press?</summary>
-          <p>The captain can run WUBER alone. Enable Portal Press there too to share the crew’s ad text and driver streak, or configure frequent flyer whispers. The captain’s panel can stay closed.</p>
+          <p>Paired advertisers can post while the captain runs WUBER alone. Enable Portal Press on the captain to manage saved crews, share ad text and the driver’s streak, or send thank-you and frequent flyer whispers from that character.</p>
         </details>
         <details><summary>Does Portal Press send anything automatically?</summary>
-          <p>Channel ads always need a click. The captain can send automatic frequent flyer whispers after a first paid ride and again when a rider qualifies. If WUBER has a Regulars rule, these start enabled. Change them in <b>Settings → Frequent flyer</b>.</p>
-          <p>Portal Press also shares listing details with the crew through in-game add-on messages. WUBER handles invitations, bookings and rides.</p>
+          <p>Every channel ad needs a click. <a href="#replies">Thank-you replies</a> start enabled on each character. The captain can also whisper riders after a first paid ride and when they qualify for a discount. If WUBER has a Regulars rule, these start enabled. Change them separately in <b>Settings → Frequent flyer</b>.</p>
+          <p>Portal Press shares listing details through in-game add-on messages. The captain can invite saved crew members with a click. WUBER handles rider invites, bookings and rides.</p>
         </details>
       </div>
     </section>
