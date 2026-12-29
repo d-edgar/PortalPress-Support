@@ -79,15 +79,16 @@ code {font-family:Consolas,monospace;color:#91ebe3;font-size:.96em}
 .switch button {font-size:14px;font-weight:600;padding:9px 16px;color:var(--muted);border-radius:8px}
 .switch button:hover {color:white;background:#21213a}
 .switch [aria-pressed=true] {background:#3a2b5e;color:#e7d9ff;box-shadow:inset 0 0 0 1px #594483}
-.screen {height:484px;display:grid;place-items:center}
-.showcase img {display:block;max-width:100%;height:auto;width:auto;max-height:484px;box-shadow:0 22px 50px #03040b80;border-radius:17px}
-#preview {width:min(480px,100%);object-fit:contain}
+.screen {width:min(480px,100%);aspect-ratio:480/556;margin-inline:auto;display:grid;place-items:center;grid-template:100% / 100%}
+.showcase img {display:block;max-width:100%;height:auto;width:auto;box-shadow:0 22px 50px #03040b80;border-radius:17px}
+#preview {width:100%;max-height:100%;object-fit:contain}
 #preview[data-view=compact] {width:min(210px,55vw,100%)}
 .feature figure {align-self:center}
 .feature figure a {display:block;width:fit-content;margin:auto;max-width:100%}
-.feature img {width:480px;max-height:none}
+.feature img {width:480px}
 .feature {border-top:1px solid var(--line)}
 .feature h2+p,.feature p+p,.feature div>h3+p {color:var(--muted);margin-top:1em}
+.feature p+h3 {margin-top:24px}
 .feature ol {margin-top:30px}
 .feature .text-link {margin-top:20px}
 .exchange {display:grid;grid-template-columns:auto 1fr;gap:10px 22px;align-items:baseline;margin:22px 0 26px;padding:17px 20px;border:1px solid #3b3254;border-radius:12px;background:#19162c}
@@ -95,7 +96,7 @@ code {font-family:Consolas,monospace;color:#91ebe3;font-size:.96em}
 .exchange dd {color:var(--purple);margin:0;font-weight:600}
 .exchange dd:last-child {color:var(--mint)}
 @media (min-width:851px) {
-  #crews figure {grid-area:1/1}
+  #crews figure,#replies figure {grid-area:1/1}
 }
 figcaption {color:#a6a7c1;font-size:13px;margin-top:18px}
 figcaption span {padding:0 6px}
@@ -135,7 +136,6 @@ footer .text-link {font-size:14px}
   .split {gap:5%}
   .switch button {padding:8px 10px}
   .button {padding-inline:16px}
-  .screen {height:min(484px,45vw);min-height:360px}
 }
 @media (max-width:850px) {
   .hero {background-image:linear-gradient(0deg,var(--page),transparent 18%),linear-gradient(90deg,#08091aff 10%,#08091aaa 49%,transparent 74%),url("assets/portal.webp");background-position:center,center,72% top}
@@ -146,7 +146,6 @@ footer .text-link {font-size:14px}
   .split {max-width:650px}
   .support {flex-direction:column;align-items:start;gap:25px}
   .support .actions {flex-direction:row;gap:23px}
-  .screen {min-height:0;height:min(484px,89vw)}
 }
 @media (max-width:700px) {
   .wrap {width:89%}
@@ -163,8 +162,6 @@ footer .text-link {font-size:14px}
   .intro {max-width:none;font-size:17px}
   .hero .actions {margin-top:23px}
   .split,#faq {border-top:1px solid var(--line);padding-block:42px;gap:22px}
-  .screen {height:min(484px,90vw)}
-  .screen img {max-height:min(484px,90vw)}
   ol {margin-top:28px}
   li {padding:0 0 24px 48px}
   .switch {display:flex;gap:0;justify-content:space-between;padding:4px;width:fit-content}

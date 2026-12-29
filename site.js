@@ -2,7 +2,7 @@ const preview = document.querySelector('#preview')
 const descriptions = {
   main: preview.alt,
   compact: 'Compact panel with a Nighthaven offer and four posting timers',
-  settings: 'Captain settings including Thank-you replies and Frequent flyer',
+  settings: 'Captain settings with the thank-you delay and Match WUBER’s window size enabled',
   report: 'Bug report template with add-on versions, crew role and game build'
 }
 const picker = document.querySelector('.switch')
@@ -12,7 +12,7 @@ for (const button of picker.querySelectorAll('button')) {
     picker.querySelector('[aria-pressed=true]').setAttribute('aria-pressed', 'false')
     button.setAttribute('aria-pressed', 'true')
     preview.dataset.view = button.dataset.view
-    preview.src = 'assets/' + button.dataset.view + '.png?v=1.2.2'
+    preview.src = 'assets/' + button.dataset.view + '.png?v=1.2.5'
     preview.alt = descriptions[button.dataset.view]
   })
 }

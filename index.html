@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Portal Press — Ads for WUBER · Setup &amp; support</title>
-  <meta name="description" content="Set up Portal Press 1.2.2 for World of Warcraft Forever. Post WUBER ads, invite a saved crew, promote raid assistants and customize thank-you replies.">
+  <meta name="description" content="Set up Portal Press 1.2.5 for World of Warcraft Forever. Post summon ads, invite your crew, minimize with WUBER and set your thank-you reply delay.">
   <meta name="theme-color" content="#0b0c18">
   <meta property="og:title" content="Portal Press — Ads for WUBER">
-  <meta property="og:description" content="Learn how to advertise WUBER summons, set up your raid and personalize replies to riders in Portal Press 1.2.2.">
+  <meta property="og:description" content="Learn how to post WUBER ads, set up a crew, dock beside the mini driver controls and choose when Portal Press replies to riders.">
   <meta property="og:image" content="https://d-edgar.github.io/PortalPress-Support/assets/portal.webp">
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="site.css?v=1.2.2">
-  <script src="site.js?v=1.2.2" defer></script>
+  <link rel="stylesheet" href="site.css?v=1.2.5">
+  <script src="site.js?v=1.2.5" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#guide">Skip to setup</a>
@@ -44,7 +44,7 @@
           <a class="button primary" href="#guide">Get started <svg aria-hidden="true"><use href="#arrow"/></svg></a>
           <a class="button" href="https://github.com/d-edgar/PortalPress-Support/issues/new?template=feature.yml"><svg aria-hidden="true"><use href="#idea"/></svg>Request a feature</a>
         </div>
-        <p class="updates"><b>New in 1.2.2</b> <a href="#crews">Saved crews</a> <a href="#replies">Thank-you replies</a></p>
+        <p class="updates"><b>New in 1.2.5</b> <a href="#windows">Minimize with WUBER</a> <a href="#replies">Reply timing</a></p>
       </div>
     </section>
     <section id="guide" class="wrap split">
@@ -54,7 +54,7 @@
         <ol>
           <li>
             <h3>Enable both add-ons</h3>
-            <p>Enable <a href="https://www.curseforge.com/wow/addons/wuber">WUBER</a> on the captain and each advertiser. Enable Portal Press on each character that posts ads or replies to riders, and on the captain to manage <a href="#crews">saved crews</a>.</p>
+            <p>Enable <a href="https://www.curseforge.com/wow/addons/wuber">WUBER</a> on the captain and each advertiser. Install <a href="https://www.curseforge.com/wow/addons/portal-press-ads-for-wuber">Portal Press from CurseForge</a> on the captain to manage <a href="#crews">saved crews</a> and on each character that posts ads or replies to riders.</p>
           </li>
           <li>
             <h3>Pair your crew in WUBER</h3>
@@ -62,7 +62,7 @@
           </li>
           <li>
             <h3>Pick your channels</h3>
-            <p>Open Portal Press from the minimap or type the command below. Expand the panel, then go to <b>Settings → Channels</b>. Choose up to four joined channels and save.</p>
+            <p>Open WUBER and Portal Press appears beside it. Expand the panel and choose up to four joined channels in <b>Settings → Channels</b>. If you closed Portal Press separately, use the minimap icon or this command.</p>
             <div class="command"><code>/portalpress</code>
               <button type="button" id="copy-command" hidden><svg aria-hidden="true"><use href="#copy"/></svg><span aria-live="polite">Copy</span></button>
             </div>
@@ -81,8 +81,8 @@
           <button aria-pressed="false" data-view="report">Bug report</button>
         </div>
         <figure>
-          <div class="screen"><img id="preview" src="assets/main.png?v=1.2.2" alt="Expanded captain panel with Crews, Settings and four advertising channels" width="480" height="413"></div>
-          <figcaption>Portal Press 1.2.2 <span>·</span> Preview with sample data</figcaption>
+          <div class="screen"><img id="preview" src="assets/main.png?v=1.2.5" alt="Expanded captain panel with Crews, Settings and four advertising channels" width="480" height="413"></div>
+          <figcaption>Portal Press 1.2.5 <span>·</span> Preview with sample data</figcaption>
         </figure>
       </div>
     </section>
@@ -98,7 +98,7 @@
           </li>
           <li>
             <h3>Invite missing → Convert to Raid</h3>
-            <p>Select your crew and click <b>Invite missing</b>. Keep the panel open while invites go out. Once someone joins, click <b>Convert to Raid</b>. If the party filled up, use <b>Invite missing</b> again.</p>
+            <p>Select your crew and click <b>Invite missing</b>. Keep Crews visible until invites finish. Hiding it stops remaining invites. Once someone joins, click <b>Convert to Raid</b>. If the party filled up, use <b>Invite missing</b> again.</p>
           </li>
           <li>
             <h3>Promote Crew</h3>
@@ -112,22 +112,40 @@
         <figcaption>Saved crews <span>·</span> Sample roster</figcaption>
       </figure>
     </section>
+    <section id="windows" class="wrap split feature" aria-labelledby="window-title">
+      <div>
+        <p class="kicker">Settings · Window size</p>
+        <h2 id="window-title">Minimize with WUBER</h2>
+        <p>Click the <b>X on WUBER’s phone</b> while driving. Portal Press goes compact beside the mini driver controls, keeping your channel buttons and timers in reach. You can still expand it to edit an ad.</p>
+        <h3>Pick up where you left off</h3>
+        <p>Reopen the phone and your previous view returns. An expanded panel goes back to its saved spot, a compact panel stays compact and any settings you were editing are still there.</p>
+        <h3>Choose for each character</h3>
+        <p><b>Match WUBER’s window size</b> is on by default. To keep the same size, open <b>Settings</b>, switch it off below <b>Theme</b> and click <b>Save</b>. Portal Press still docks beside the mini controls.</p>
+        <a class="text-link" href="#window-help">What if the panel disappears? <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <figure class="showcase">
+        <a href="assets/settings.png?v=1.2.5"><img loading="lazy" src="assets/settings.png?v=1.2.5" width="480" height="556" alt="Portal Press Settings with Match WUBER’s window size turned on below Theme"></a>
+        <figcaption>Settings <span>·</span> Window size follows WUBER by default</figcaption>
+      </figure>
+    </section>
     <section id="replies" class="wrap split feature" aria-labelledby="reply-title">
       <div>
         <p class="kicker">Captain · Messenger · Helpers</p>
         <h2 id="reply-title">Make replies your own</h2>
-        <p><b>Thank-you replies are on by default.</b> Only the character who receives a rider’s whisper answers it. Open <b>Settings → Thank-you replies</b> on that character to change the wording or turn replies off.</p>
+        <p><b>Thank-you replies are on by default.</b> Only the character who receives a rider’s whisper answers it. Open <b>Settings → Thank-you replies</b> on that character to change the wording, set the delay or turn replies off.</p>
         <dl class="exchange">
           <dt>Rider</dt><dd>TY, sir!</dd>
-          <dt>2 seconds later</dt><dd>&lt;3 of course!</dd>
+          <dt>Default reply after 2s</dt><dd>&lt;3 of course!</dd>
         </dl>
+        <h3>Choose when to reply</h3>
+        <p>Enter a whole number from <b>0 to 30 seconds</b> in <b>Delay</b> beside <b>Your reply</b>. Use <b>0</b> for an immediate reply. Click <b>Save</b> to apply the delay to new whispers.</p>
         <h3>Choose which whispers count</h3>
         <p>Separate phrases with commas. Try <code>ty, tyty, tysm, thank you kindly</code>. Add <code>sir</code> to <b>Optional endings</b> and both “TY!” and “ty, sir!” match. A longer message like “ty, can you wait?” won’t trigger the default reply.</p>
         <p>Clear the endings to match only the listed phrases. <b>Reset phrases</b> restores both lists and keeps your reply. Click <b>Save</b> to apply changes.</p>
         <p>Each character answers at most once per rider every two minutes, during a ride or up to two minutes after it ends.</p>
       </div>
       <figure class="showcase">
-        <a href="assets/thanks.png"><img loading="lazy" src="assets/thanks.png" width="480" height="546" alt="Thank-you replies settings with the reply, comma-separated phrases, optional endings and Reset phrases button"></a>
+        <a href="assets/thanks.png?v=1.2.5"><img loading="lazy" src="assets/thanks.png?v=1.2.5" width="480" height="546" alt="Thank-you replies with the two-second delay, custom phrases and optional endings"></a>
         <figcaption>Thank-you replies <span>·</span> Default settings</figcaption>
       </figure>
     </section>
@@ -136,7 +154,7 @@
         <p class="kicker">A note from the warlock</p>
         <h2 id="story-title">Why I built Portal Press</h2>
         <p>Before WUBER was announced, I built a little summoning add-on called FelFare for my own warlock. I didn’t log every trip while I was tinkering with it, but I’d put my total at just over <b>4,000 summons</b>.</p>
-        <p>When WUBER took off, I was happy to let it handle bookings. I still wanted my ads to sound like me, so I took the ad tools from FelFare and built Portal Press. In 1.2.2 I brought over two more favorites, saved crews and thank-you replies.</p>
+        <p>When WUBER took off, I was happy to let it handle bookings. I still wanted my ads to sound like me, so I took the ad tools from FelFare and built Portal Press. I brought over <a href="#crews">saved crews</a> and <a href="#replies">thank-you replies</a> in 1.2.2. Now you can adjust the timing of those replies, too.</p>
       </div>
       <div>
         <p>My warlock and two clickers might be in Nighthaven. Sometimes I run a fourth account so my messenger can post in Trade from Stormwind. With different layers and channels in the mix, someone who missed the ad in town might catch a clicker’s post in LFG.</p>
@@ -173,8 +191,12 @@
           <p>Choose <b>Settings → Ad &amp; driver → Use auto</b> and save. Keep <code>{driver}</code>, <code>{dest}</code> and <code>{price}</code> in your message. The captain sets the destination in WUBER.</p>
           <p>With <b>Where I stand</b> selected, the compact panel may show Nighthaven. Hover over the channel to see Nighthaven (Moonglade) in the full ad, even if your advertiser is in Stormwind.</p>
         </details>
-        <details><summary>Where did the panel go after a reload?</summary>
-          <p>If you closed it with the X, it stays closed. Click the Portal Press minimap icon or type <code>/portalpress</code>. If the command does nothing, check that both add-ons are enabled on this character.</p>
+        <details id="window-help"><summary>Where did the panel go after closing WUBER or reloading?</summary>
+          <p>When WUBER closes completely, Portal Press hides with it. After a reload, Portal Press waits for the phone or mini driver controls to appear. Docking waits until combat ends.</p>
+          <p>If you clicked <b>Portal Press’s own X</b>, it stays closed across reloads. Click its minimap icon or type <code>/portalpress</code> to reopen it. If the command does nothing, check that both add-ons are enabled on this character.</p>
+        </details>
+        <details><summary>Why does Portal Press move or shrink beside the mini driver?</summary>
+          <p>WUBER’s summon button and the panel below it can appear separately and have different widths. Portal Press makes room for both. If there’s very little space, it can scale down slightly even with <a href="#windows">window size matching</a> off. Move the mini controls toward one side of the screen to give it more room.</p>
         </details>
         <details><summary>Does the captain need Portal Press?</summary>
           <p>Paired advertisers can post while the captain runs WUBER alone. Enable Portal Press on the captain to manage saved crews, share ad text and the driver’s streak, or send thank-you and frequent flyer whispers from that character.</p>
