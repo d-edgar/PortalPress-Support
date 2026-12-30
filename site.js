@@ -1,6 +1,8 @@
 const descriptions = {
   main: document.querySelector('#preview').alt,
-  compact: 'Compact captain panel with Crew, Settings and Insights below the channel timers',
+  compact: 'Compact captain panel with two rivals, a lowest open fare of 2g and Crew, Settings and Insights below the channel timers.',
+  fare: document.querySelector('#fare-preview').alt,
+  help: 'In-game Help opens to Fares with additional tabs for Insights, Ads, Crew and Replies.',
   settings: 'Captain settings with window size matching and update notifications enabled',
   report: 'Bug report template with add-on versions, crew role and game build',
   market: document.querySelector('#market-preview').alt,
@@ -30,12 +32,13 @@ for (const picker of document.querySelectorAll('.switch')) {
 function openSection() {
   const target = document.getElementById(location.hash.slice(1))
   if (target?.tagName === 'DETAILS') target.open = true
-  if (target?.id === 'compact') target.querySelector('[data-view=compact]').click()
+  const view = {compact:'compact', fares:'fare', help:'help'}[target?.id]
+  if (view) target.querySelector('[data-view='+view+']').click()
 }
 window.addEventListener('hashchange', openSection)
-for (const link of document.querySelectorAll('a[href="#compact"]')) {
+for (const link of document.querySelectorAll('a[href="#compact"], a[href="#fares"], a[href="#help"]')) {
   link.addEventListener('click', () => {
-    if (location.hash === '#compact') openSection()
+    if (location.hash === link.hash) openSection()
   })
 }
 openSection()

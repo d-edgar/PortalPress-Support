@@ -92,12 +92,13 @@ code {font-family:Consolas,monospace;color:#91ebe3;font-size:.96em}
 .feature p+h3 {margin-top:24px}
 .feature ol {margin-top:30px}
 .feature .text-link {margin-top:20px}
+.countdown {color:#ffcf67;font-variant-numeric:tabular-nums;white-space:nowrap}
 .exchange {display:grid;grid-template-columns:auto 1fr;gap:10px 22px;align-items:baseline;margin:22px 0 26px;padding:17px 20px;border:1px solid #3b3254;border-radius:12px;background:#19162c}
 .exchange dt {color:var(--muted);font-size:14px}
 .exchange dd {color:var(--purple);margin:0;font-weight:600}
 .exchange dd:last-child {color:var(--mint)}
 @media (min-width:851px) {
-  #insights figure,#windows figure {grid-area:1/1}
+  #fares figure,#insights figure,#windows figure {grid-area:1/1}
 }
 figcaption {color:#a6a7c1;font-size:13px;margin-top:18px}
 figcaption span {padding:0 6px}
@@ -190,5 +191,6 @@ footer .text-link {font-size:14px}
   .brand {font-size:16px;gap:5px}
   nav .button svg {display:none}
   .switch {display:grid;grid-template-columns:1fr 1fr;width:100%}
+  #help .switch {display:flex}
   .actions .button {width:100%}
 }

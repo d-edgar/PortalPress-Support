@@ -4,7 +4,13 @@ Portal Press helps you advertise your WUBER captain’s live destination and far
 
 [Setup and FAQ](https://d-edgar.github.io/PortalPress-Support/) · [Report a bug](https://github.com/d-edgar/PortalPress-Support/issues/new?template=bug.yml) · [Request a feature](https://github.com/d-edgar/PortalPress-Support/issues/new?template=feature.yml) · [Browse issues](https://github.com/d-edgar/PortalPress-Support/issues)
 
-## New in 1.2.7
+## Portal Press 1.2.8
+
+- [**Other drivers at your stop**](https://d-edgar.github.io/PortalPress-Support/#fares) shows the number of other drivers and the lowest open fare below your streak. Hover for up to five listings. Each character reads its own WUBER data at the captain’s stop, even if the messenger is in town.
+- **Lowered your fare from 3g to 2g?** Riders can book at 2g as soon as they receive the update. For riders who saw 3g, [WUBER may still sort your listing at 3g](https://github.com/WuberAddon/wuber/blob/1d9f773de3bed4e7eb93f53f5c4fd8fc2a0186f6/Wuber/Net/Beacons.lua#L153-L182) for up to ten minutes. The gold countdown estimates the time left. You can still post when your channel is ready.
+- Open [**Help**](https://d-edgar.github.io/PortalPress-Support/#help) in expanded view for quick guides to fares, market insights, ads, crew setup and replies.
+
+## Market Insights and updates
 
 Click [**Insights**](https://d-edgar.github.io/PortalPress-Support/#insights) below the channels in compact view or at the top of the expanded panel. The guide lets you try all six views with sample data.
 
@@ -31,7 +37,7 @@ If WUBER minimizes while you’re editing, click the matching shortcut to resume
 ## Getting started
 
 1. Enable [WUBER](https://www.curseforge.com/wow/addons/wuber) on the captain and each advertiser. Enable [Portal Press](https://www.curseforge.com/wow/addons/portal-press-ads-for-wuber) on each character that posts ads or replies to riders, and on the captain to manage crews.
-2. Pair your crew in WUBER. Have the captain lead, select only the captain under **Who summons?** and open **Sell summons** with two helpers nearby.
+2. Pair your crew in WUBER and have the captain lead. In WUBER 3, enable **Choose who summons** and select only the captain. Open **Sell summons** with two paired helpers nearby.
 3. Portal Press opens and hides with WUBER. If you closed it separately, click its minimap icon or type `/portalpress`. Choose **Settings → Channels** and save your joined channels.
 4. Hover to check the destination, fare and message before clicking a channel. Community posts open a draft that you confirm with Enter.
 
