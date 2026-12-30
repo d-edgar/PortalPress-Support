@@ -4,7 +4,15 @@ Portal Press helps you advertise your WUBER captain’s live destination and far
 
 [Setup and FAQ](https://d-edgar.github.io/PortalPress-Support/) · [Report a bug](https://github.com/d-edgar/PortalPress-Support/issues/new?template=bug.yml) · [Request a feature](https://github.com/d-edgar/PortalPress-Support/issues/new?template=feature.yml) · [Browse issues](https://github.com/d-edgar/PortalPress-Support/issues)
 
-## New in 1.2.6
+## New in 1.2.7
+
+Click [**Insights**](https://d-edgar.github.io/PortalPress-Support/#insights) below the channels in compact view or at the top of the expanded panel. The guide lets you try all six views with sample data.
+
+- **Top picks**, **Demand** and **Gaps** show where riders are asking to go and which active wishes have no visible driver.
+- **Value** compares earning potential. **Rivals** finds stops with demand and fewer drivers. **Earnings** shows seven days of actual trade payments on this WUBER account.
+- [**Update notifications**](https://d-edgar.github.io/PortalPress-Support/#notifications) are on by default. When two characters in your group or guild report the same newer version, the header highlights it and you get a local reminder at most once a day. Turn it off in **Settings** on any character. Install releases through [CurseForge](https://www.curseforge.com/wow/addons/portal-press-ads-for-wuber).
+
+## Captain shortcuts
 
 On your WUBER captain, open **Crew** and **Settings** in one click. The shortcuts sit below the channel buttons in [compact view](https://d-edgar.github.io/PortalPress-Support/#compact) and together at the top in expanded view. **Back** returns you to your previous view.
 

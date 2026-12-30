@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Portal Press — Ads for WUBER · Setup &amp; support</title>
-  <meta name="description" content="Set up Portal Press 1.2.6 for World of Warcraft Forever. Open Crew and Settings from the compact WUBER captain panel, invite helpers and post summon ads.">
+  <meta name="description" content="Set up Portal Press 1.2.7 for World of Warcraft Forever. Compare WUBER summon demand, manage your crew, preview ads and learn how update notifications work.">
   <meta name="theme-color" content="#0b0c18">
   <meta property="og:title" content="Portal Press — Ads for WUBER">
-  <meta property="og:description" content="Find the new Crew and Settings shortcuts on your WUBER captain, set up your raid and preview summon ads before posting.">
+  <meta property="og:description" content="Explore six Market Insights views, find riders waiting for a driver and compare your WUBER earnings by destination.">
   <meta property="og:image" content="https://d-edgar.github.io/PortalPress-Support/assets/portal.webp">
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="site.css?v=1.2.6">
-  <script src="site.js?v=1.2.6" defer></script>
+  <link rel="stylesheet" href="site.css?v=1.2.7">
+  <script src="site.js?v=1.2.7" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#guide">Skip to setup</a>
@@ -39,12 +39,12 @@
       <div class="wrap">
         <p class="kicker">World of Warcraft Forever</p>
         <h1 id="title">Portal <span>Press</span></h1>
-        <p class="intro">Advertise WUBER summons from any paired character. Get your crew into a raid and give riders a personal reply when they say thanks.</p>
+        <p class="intro">Find out where riders want to go. Set up your crew and advertise your WUBER summons from any paired character.</p>
         <div class="actions">
           <a class="button primary" href="#guide">Get started <svg aria-hidden="true"><use href="#arrow"/></svg></a>
           <a class="button" href="https://github.com/d-edgar/PortalPress-Support/issues/new?template=feature.yml"><svg aria-hidden="true"><use href="#idea"/></svg>Request a feature</a>
         </div>
-        <p class="updates"><b>New in 1.2.6</b> <a href="#crews">Captain shortcuts</a> <a href="#compact">See compact view</a></p>
+        <p class="updates"><b>New in 1.2.7</b> <a href="#insights">Market Insights</a> <a href="#notifications">Update notifications</a></p>
       </div>
     </section>
     <section id="guide" class="wrap split">
@@ -75,17 +75,43 @@
         </ol>
       </div>
       <div class="showcase" id="compact">
-        <div class="switch" role="group" aria-label="Preview a panel" hidden>
+        <div class="switch" role="group" aria-label="Preview a panel" aria-controls="preview" hidden>
           <button aria-pressed="true" data-view="main">Expanded</button>
           <button aria-pressed="false" data-view="compact">Compact</button>
           <button aria-pressed="false" data-view="settings">Settings</button>
           <button aria-pressed="false" data-view="report">Bug report</button>
         </div>
         <figure>
-          <div class="screen"><img id="preview" src="assets/main.png?v=1.2.6" alt="Expanded captain panel with Crew and Settings side by side at the top and four ad channels below" width="480" height="413"></div>
-          <figcaption>Portal Press 1.2.6 <span>·</span> Captain preview with sample data</figcaption>
+          <div class="screen"><img id="preview" src="assets/main.png?v=1.2.7" alt="Expanded captain panel with Insights, Crew and Settings above the ad preview and four channels" width="480" height="413"></div>
+          <figcaption>Portal Press 1.2.7 <span>·</span> Captain preview with sample data</figcaption>
         </figure>
       </div>
+    </section>
+    <section id="insights" class="wrap split feature" aria-labelledby="insights-title">
+      <div>
+        <p class="kicker">Market Insights</p>
+        <h2 id="insights-title">Where should I summon?</h2>
+        <p>Click <b>Insights</b> below the channels in <a href="#compact">compact view</a> or at the top of the expanded panel. Captains, messengers and helpers can check the market before opening for rides.</p>
+        <h3>Find a gap</h3>
+        <p>In this example, Winterspring has 14 requests and three drivers. Nighthaven has fewer requests, but three active wishes and no driver. That’s why <b>Top picks</b> recommends Nighthaven.</p>
+        <p>Use <b>Demand</b> to see requests from roughly the last hour. <b>Gaps</b> shows active wishes with no visible open or busy driver. <b>Rivals</b> puts the least crowded stops with demand first.</p>
+        <h3>Compare potential with earnings</h3>
+        <p><b>Value</b> estimates earning potential from rider interest, offers, fares and competing drivers. <b>Earnings</b> shows seven days of recorded trade payments on this WUBER account. Check it on the captain if that’s where you collect gold.</p>
+        <p>Live views refresh every ten seconds while open. Hover over a row in game for details. <b>Back</b> returns to your ads without changing your listing.</p>
+        <a class="text-link" href="#market-help">How do I read these numbers? <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <figure class="showcase">
+        <div class="switch" role="group" aria-label="Explore Market Insights with sample data" aria-controls="market-preview" hidden>
+          <button aria-pressed="true" data-view="market">Top picks</button>
+          <button aria-pressed="false" data-view="demand">Demand</button>
+          <button aria-pressed="false" data-view="gaps">Gaps</button>
+          <button aria-pressed="false" data-view="value">Value</button>
+          <button aria-pressed="false" data-view="rivals">Rivals</button>
+          <button aria-pressed="false" data-view="earnings">Earnings</button>
+        </div>
+        <a href="assets/market.png?v=1.2.7"><img id="market-preview" loading="lazy" src="assets/market.png?v=1.2.7" width="480" height="464" alt="Top picks recommends Nighthaven with three active wishes, no driver and a median offer of 3g."></a>
+        <figcaption>Sample data <span>·</span> Select the image for a larger view</figcaption>
+      </figure>
     </section>
     <section id="crews" class="wrap split feature" aria-labelledby="crew-title">
       <div>
@@ -126,8 +152,8 @@
         <a class="text-link" href="#window-help">What if the panel disappears? <svg aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
       <figure class="showcase">
-        <a href="assets/settings.png?v=1.2.6"><img loading="lazy" src="assets/settings.png?v=1.2.6" width="480" height="556" alt="Portal Press Settings with Match WUBER’s window size turned on below Theme"></a>
-        <figcaption>Settings <span>·</span> Window size follows WUBER by default</figcaption>
+        <a href="assets/settings.png?v=1.2.7"><img loading="lazy" src="assets/settings.png?v=1.2.7" width="480" height="614" alt="Captain settings with Match WUBER’s window size and Update notifications enabled below Theme"></a>
+        <figcaption>Settings <span>·</span> Window size and <a href="#notifications">update notifications</a></figcaption>
       </figure>
     </section>
     <section id="replies" class="wrap split feature" aria-labelledby="reply-title">
@@ -147,7 +173,7 @@
         <p>Each character answers at most once per rider every two minutes, during a ride or up to two minutes after it ends.</p>
       </div>
       <figure class="showcase">
-        <a href="assets/thanks.png?v=1.2.6"><img loading="lazy" src="assets/thanks.png?v=1.2.6" width="480" height="546" alt="Thank-you replies with the two-second delay, custom phrases and optional endings"></a>
+        <a href="assets/thanks.png?v=1.2.7"><img loading="lazy" src="assets/thanks.png?v=1.2.7" width="480" height="546" alt="Thank-you replies with the two-second delay, custom phrases and optional endings"></a>
         <figcaption>Thank-you replies <span>·</span> Default settings</figcaption>
       </figure>
     </section>
@@ -171,6 +197,16 @@
         <a class="text-link" href="https://github.com/d-edgar/PortalPress-Support/issues">Browse existing issues <svg aria-hidden="true"><use href="#out"/></svg></a>
       </div>
       <div class="questions">
+        <details id="notifications"><summary>How do update notifications work?</summary>
+          <p>Starting in <b>1.2.7</b>, Portal Press compares version numbers with other copies in your party, raid or guild. When two different characters report the same newer version, the header shows it in gold and you get a local chat reminder at most once every 24 hours per character.</p>
+          <p>This check shares only the version number. To turn it off for a character, open <a href="#windows">Settings</a>, switch <b>Update notifications</b> off and click <b>Save</b>.</p>
+          <p>Check <a href="https://www.curseforge.com/wow/addons/portal-press-ads-for-wuber">CurseForge</a> for available releases and install updates there. Portal Press can’t verify release approval or download files. Anyone on 1.2.6 or earlier needs to update through CurseForge before they can receive reminders.</p>
+        </details>
+        <details id="market-help"><summary>Why do my Market Insights numbers look different?</summary>
+          <p>Each character sees the activity WUBER has heard locally. Requests can repeat, and a rider can appear in several columns. A request alone doesn’t tell you if that rider is still waiting. If wishes are off, enable <b>Show what riders want</b> in WUBER’s Driving settings.</p>
+          <p><b>Top picks</b> puts unserved wishes first, then follows WUBER’s demand ranking. <b>Value</b> uses the largest of requests, wishes and queue size, multiplies it by the median rider offer or open fare, then divides by the number of rival drivers plus one. It skips unpriced stops.</p>
+          <p><b>Earnings</b> refreshes once a minute and respects WUBER’s earnings reset. It includes actual trades, even partial payments, and excludes manual-only entries, gifts and free guild rides. Market and payment figures stay local. Neither view measures net profit per hour.</p>
+        </details>
         <details id="shortcuts"><summary>Why don’t I see Crew and Settings in compact view?</summary>
           <p>These shortcuts appear on the character WUBER identifies as captain, even before you form a party. Check that the captain has Portal Press 1.2.6 or later enabled. Look <a href="#compact">below the channel buttons</a>.</p>
           <p>Paired messengers and helpers keep their compact ad buttons. Expand their panel to open <b>Settings</b>. Manage saved crews on the captain.</p>
@@ -209,7 +245,7 @@
         </details>
         <details><summary>Does Portal Press send anything automatically?</summary>
           <p>Every channel ad needs a click. <a href="#replies">Thank-you replies</a> start enabled on each character. The captain can also whisper riders after a first paid ride and when they qualify for a discount. If WUBER has a Regulars rule, these start enabled. Change them separately in <b>Settings → Frequent flyer</b>.</p>
-          <p>Portal Press shares listing details through in-game add-on messages. The captain can invite saved crew members with a click. WUBER handles rider invites, bookings and rides.</p>
+          <p>Portal Press shares listing details with your group through in-game add-on messages. Optional <a href="#notifications">update notifications</a> exchange version numbers with your group and guild. The captain can invite saved crew members with a click. WUBER handles rider invites, bookings and rides.</p>
         </details>
       </div>
     </section>

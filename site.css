@@ -84,7 +84,8 @@ code {font-family:Consolas,monospace;color:#91ebe3;font-size:.96em}
 #preview {width:100%;max-height:100%;object-fit:contain}
 #preview[data-view=compact] {width:min(210px,55vw,100%)}
 .feature figure {align-self:center}
-.feature figure a {display:block;width:fit-content;margin:auto;max-width:100%}
+.feature figure > a {display:block;width:fit-content;margin:auto;max-width:100%}
+#insights .switch {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:min(480px,100%)}
 .feature img {width:480px}
 .feature {border-top:1px solid var(--line)}
 .feature h2+p,.feature p+p,.feature div>h3+p {color:var(--muted);margin-top:1em}
@@ -96,7 +97,7 @@ code {font-family:Consolas,monospace;color:#91ebe3;font-size:.96em}
 .exchange dd {color:var(--purple);margin:0;font-weight:600}
 .exchange dd:last-child {color:var(--mint)}
 @media (min-width:851px) {
-  #crews figure,#replies figure {grid-area:1/1}
+  #insights figure,#windows figure {grid-area:1/1}
 }
 figcaption {color:#a6a7c1;font-size:13px;margin-top:18px}
 figcaption span {padding:0 6px}
