@@ -13,7 +13,7 @@ body:
     id: report
     attributes:
       label: What happened?
-      description: In Portal Press, expand the panel and open Settings → Report a bug. Copy the template with Ctrl+C or Cmd+C, paste it here and complete the last three lines. If the panel won't open, share what you know.
+      description: In Portal Press, open Settings → Report a bug. On a paired messenger or helper, expand the panel first. Copy the template with Ctrl+C or Cmd+C, paste it here and complete the last three lines. If the panel won't open, share what you know.
       placeholder: |
         Portal Press version, WUBER version and crew role
         WoW Forever version and build

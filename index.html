@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Portal Press — Ads for WUBER · Setup &amp; support</title>
-  <meta name="description" content="Set up Portal Press 1.2.5 for World of Warcraft Forever. Post summon ads, invite your crew, minimize with WUBER and set your thank-you reply delay.">
+  <meta name="description" content="Set up Portal Press 1.2.6 for World of Warcraft Forever. Open Crew and Settings from the compact WUBER captain panel, invite helpers and post summon ads.">
   <meta name="theme-color" content="#0b0c18">
   <meta property="og:title" content="Portal Press — Ads for WUBER">
-  <meta property="og:description" content="Learn how to post WUBER ads, set up a crew, dock beside the mini driver controls and choose when Portal Press replies to riders.">
+  <meta property="og:description" content="Find the new Crew and Settings shortcuts on your WUBER captain, set up your raid and preview summon ads before posting.">
   <meta property="og:image" content="https://d-edgar.github.io/PortalPress-Support/assets/portal.webp">
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="site.css?v=1.2.5">
-  <script src="site.js?v=1.2.5" defer></script>
+  <link rel="stylesheet" href="site.css?v=1.2.6">
+  <script src="site.js?v=1.2.6" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#guide">Skip to setup</a>
@@ -44,7 +44,7 @@
           <a class="button primary" href="#guide">Get started <svg aria-hidden="true"><use href="#arrow"/></svg></a>
           <a class="button" href="https://github.com/d-edgar/PortalPress-Support/issues/new?template=feature.yml"><svg aria-hidden="true"><use href="#idea"/></svg>Request a feature</a>
         </div>
-        <p class="updates"><b>New in 1.2.5</b> <a href="#windows">Minimize with WUBER</a> <a href="#replies">Reply timing</a></p>
+        <p class="updates"><b>New in 1.2.6</b> <a href="#crews">Captain shortcuts</a> <a href="#compact">See compact view</a></p>
       </div>
     </section>
     <section id="guide" class="wrap split">
@@ -62,7 +62,8 @@
           </li>
           <li>
             <h3>Pick your channels</h3>
-            <p>Open WUBER and Portal Press appears beside it. Expand the panel and choose up to four joined channels in <b>Settings → Channels</b>. If you closed Portal Press separately, use the minimap icon or this command.</p>
+            <p>Open WUBER and Portal Press appears beside it. On the captain, click <b>Settings</b> in either view. On a messenger or helper, expand the panel first. Choose up to four joined channels under <b>Channels</b> and click <b>Save</b>.</p>
+            <p>If you closed Portal Press separately, use the minimap icon or this command.</p>
             <div class="command"><code>/portalpress</code>
               <button type="button" id="copy-command" hidden><svg aria-hidden="true"><use href="#copy"/></svg><span aria-live="polite">Copy</span></button>
             </div>
@@ -73,7 +74,7 @@
           </li>
         </ol>
       </div>
-      <div class="showcase">
+      <div class="showcase" id="compact">
         <div class="switch" role="group" aria-label="Preview a panel" hidden>
           <button aria-pressed="true" data-view="main">Expanded</button>
           <button aria-pressed="false" data-view="compact">Compact</button>
@@ -81,24 +82,24 @@
           <button aria-pressed="false" data-view="report">Bug report</button>
         </div>
         <figure>
-          <div class="screen"><img id="preview" src="assets/main.png?v=1.2.5" alt="Expanded captain panel with Crews, Settings and four advertising channels" width="480" height="413"></div>
-          <figcaption>Portal Press 1.2.5 <span>·</span> Preview with sample data</figcaption>
+          <div class="screen"><img id="preview" src="assets/main.png?v=1.2.6" alt="Expanded captain panel with Crew and Settings side by side at the top and four ad channels below" width="480" height="413"></div>
+          <figcaption>Portal Press 1.2.6 <span>·</span> Captain preview with sample data</figcaption>
         </figure>
       </div>
     </section>
     <section id="crews" class="wrap split feature" aria-labelledby="crew-title">
       <div>
-        <p class="kicker">Captain · Crews</p>
+        <p class="kicker">Captain shortcuts</p>
         <h2 id="crew-title">Set up your raid</h2>
-        <p>Save a roster for each group you play with. Your evening crew can summon to Nighthaven one day and Everlook the next.</p>
+        <p>On your WUBER captain, find <b>Crew</b> and <b>Settings</b> below the channel buttons in compact view or at the top in expanded view. Click either to open the full panel. Use <b>Back</b> to return to your previous view.</p>
         <ol>
           <li>
             <h3>Save up to eight names</h3>
-            <p>On your captain, expand Portal Press and open <b>Crews</b>. Name the crew, then choose <b>Pick from WUBER</b> or enter full character names. Leave yourself out and click <b>Save crew</b>.</p>
+            <p>Click <b>Crew</b> and name your group. Choose <b>Pick from WUBER</b> or enter full character names. Leave yourself out and click <b>Save crew</b>. You can use the same crew at any destination.</p>
           </li>
           <li>
             <h3>Invite missing → Convert to Raid</h3>
-            <p>Select your crew and click <b>Invite missing</b>. Keep Crews visible until invites finish. Hiding it stops remaining invites. Once someone joins, click <b>Convert to Raid</b>. If the party filled up, use <b>Invite missing</b> again.</p>
+            <p>Select your crew and click <b>Invite missing</b>. Keep the crew panel open until invites finish. Hiding it stops remaining invites. Once someone joins, click <b>Convert to Raid</b>. If the party filled up, use <b>Invite missing</b> again.</p>
           </li>
           <li>
             <h3>Promote Crew</h3>
@@ -118,13 +119,14 @@
         <h2 id="window-title">Minimize with WUBER</h2>
         <p>Click the <b>X on WUBER’s phone</b> while driving. Portal Press goes compact beside the mini driver controls, keeping your channel buttons and timers in reach. You can still expand it to edit an ad.</p>
         <h3>Pick up where you left off</h3>
-        <p>Reopen the phone and your previous view returns. An expanded panel goes back to its saved spot, a compact panel stays compact and any settings you were editing are still there.</p>
+        <p>Reopen the phone to restore your previous view, position and unsaved edits. On the captain, you can also click <b>Crew</b> or <b>Settings</b> to resume a draft while WUBER stays minimized.</p>
+        <p>For example, if you were editing a thank-you reply, you can open <b>Crew</b> to invite your helpers. Once the invites finish, click <b>Back</b> to finish your reply.</p>
         <h3>Choose for each character</h3>
         <p><b>Match WUBER’s window size</b> is on by default. To keep the same size, open <b>Settings</b>, switch it off below <b>Theme</b> and click <b>Save</b>. Portal Press still docks beside the mini controls.</p>
         <a class="text-link" href="#window-help">What if the panel disappears? <svg aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
       <figure class="showcase">
-        <a href="assets/settings.png?v=1.2.5"><img loading="lazy" src="assets/settings.png?v=1.2.5" width="480" height="556" alt="Portal Press Settings with Match WUBER’s window size turned on below Theme"></a>
+        <a href="assets/settings.png?v=1.2.6"><img loading="lazy" src="assets/settings.png?v=1.2.6" width="480" height="556" alt="Portal Press Settings with Match WUBER’s window size turned on below Theme"></a>
         <figcaption>Settings <span>·</span> Window size follows WUBER by default</figcaption>
       </figure>
     </section>
@@ -145,7 +147,7 @@
         <p>Each character answers at most once per rider every two minutes, during a ride or up to two minutes after it ends.</p>
       </div>
       <figure class="showcase">
-        <a href="assets/thanks.png?v=1.2.5"><img loading="lazy" src="assets/thanks.png?v=1.2.5" width="480" height="546" alt="Thank-you replies with the two-second delay, custom phrases and optional endings"></a>
+        <a href="assets/thanks.png?v=1.2.6"><img loading="lazy" src="assets/thanks.png?v=1.2.6" width="480" height="546" alt="Thank-you replies with the two-second delay, custom phrases and optional endings"></a>
         <figcaption>Thank-you replies <span>·</span> Default settings</figcaption>
       </figure>
     </section>
@@ -169,12 +171,16 @@
         <a class="text-link" href="https://github.com/d-edgar/PortalPress-Support/issues">Browse existing issues <svg aria-hidden="true"><use href="#out"/></svg></a>
       </div>
       <div class="questions">
+        <details id="shortcuts"><summary>Why don’t I see Crew and Settings in compact view?</summary>
+          <p>These shortcuts appear on the character WUBER identifies as captain, even before you form a party. Check that the captain has Portal Press 1.2.6 or later enabled. Look <a href="#compact">below the channel buttons</a>.</p>
+          <p>Paired messengers and helpers keep their compact ad buttons. Expand their panel to open <b>Settings</b>. Manage saved crews on the captain.</p>
+        </details>
         <details id="pairings"><summary>Does switching crews change my WUBER pairings?</summary>
-          <p>No. Selecting, editing or deleting a saved crew leaves pairings alone. For a new helper, choose <b>Crews → Review WUBER</b>, check the names under <b>Request pairing</b> and click <b>Apply changes</b>. Have each helper accept in WUBER before inviting them.</p>
+          <p>No. Selecting, editing or deleting a saved crew leaves pairings alone. For a new helper, choose <b>Crew → Review WUBER</b>, check the names under <b>Request pairing</b> and click <b>Apply changes</b>. Have each helper accept in WUBER before inviting them.</p>
           <p><b>Unpair from WUBER</b> starts unchecked. Unpairing leaves the character in your WoW group, but they may have to accept a new pairing to return. If WUBER lists another warlock under <b>Who summons?</b>, choose <b>Captain only</b> in the review.</p>
         </details>
         <details><summary>Why can’t I convert or promote my crew?</summary>
-          <p>Open <a href="#crews">Crews</a> on the captain, save any edits and make sure you lead the group. Wait until at least one person joins before converting. Promotion requires a raid and an online member of the selected crew who still needs assistant. Both actions wait until you’re out of combat and outside instance groups.</p>
+          <p>Open <a href="#crews">Crew</a> on the captain, save any edits and make sure you lead the group. Wait until at least one person joins before converting. Promotion requires a raid and an online member of the selected crew who still needs assistant. Both actions wait until you’re out of combat and outside instance groups.</p>
         </details>
         <details><summary>Why didn’t a thank-you get a reply?</summary>
           <p>Check <a href="#replies">Thank-you replies</a> on the character who received the whisper. Replies pause when WUBER sales are closed or paused, WUBER whispers are off, or chat is restricted. They also skip combat, instance groups and blocked riders.</p>

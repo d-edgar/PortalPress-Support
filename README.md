@@ -4,7 +4,13 @@ Portal Press helps you advertise your WUBER captain’s live destination and far
 
 [Setup and FAQ](https://d-edgar.github.io/PortalPress-Support/) · [Report a bug](https://github.com/d-edgar/PortalPress-Support/issues/new?template=bug.yml) · [Request a feature](https://github.com/d-edgar/PortalPress-Support/issues/new?template=feature.yml) · [Browse issues](https://github.com/d-edgar/PortalPress-Support/issues)
 
-## New in 1.2.5
+## New in 1.2.6
+
+On your WUBER captain, open **Crew** and **Settings** in one click. The shortcuts sit below the channel buttons in [compact view](https://d-edgar.github.io/PortalPress-Support/#compact) and together at the top in expanded view. **Back** returns you to your previous view.
+
+If WUBER minimizes while you’re editing, click the matching shortcut to resume your draft. Paired messengers and helpers still expand Portal Press to open **Settings**. [Find the captain shortcuts](https://d-edgar.github.io/PortalPress-Support/#shortcuts).
+
+## Window and reply preferences
 
 - [Minimize with WUBER](https://d-edgar.github.io/PortalPress-Support/#windows) keeps your ad buttons beside the mini driver controls. Reopen the phone to restore your previous view, position and unsaved edits. Turn off **Settings → Match WUBER’s window size** to keep your preferred size on that character.
 - [Set your reply delay](https://d-edgar.github.io/PortalPress-Support/#replies) under **Settings → Thank-you replies**. Choose a whole number from 0 to 30 seconds. The default is two seconds. Use 0 for an immediate reply.
@@ -18,12 +24,12 @@ Portal Press helps you advertise your WUBER captain’s live destination and far
 
 1. Enable [WUBER](https://www.curseforge.com/wow/addons/wuber) on the captain and each advertiser. Enable [Portal Press](https://www.curseforge.com/wow/addons/portal-press-ads-for-wuber) on each character that posts ads or replies to riders, and on the captain to manage crews.
 2. Pair your crew in WUBER. Have the captain lead, select only the captain under **Who summons?** and open **Sell summons** with two helpers nearby.
-3. Portal Press opens and hides with WUBER. If you closed it separately, click its minimap icon or type `/portalpress`. Expand the panel, choose **Settings → Channels** and save your joined channels.
+3. Portal Press opens and hides with WUBER. If you closed it separately, click its minimap icon or type `/portalpress`. Choose **Settings → Channels** and save your joined channels.
 4. Hover to check the destination, fare and message before clicking a channel. Community posts open a draft that you confirm with Enter.
 
 ## Reporting a problem
 
-Check [existing issues](https://github.com/d-edgar/PortalPress-Support/issues?q=is%3Aissue) first. In the expanded panel, open **Settings → Report a bug** and copy the template. Paste it into the bug form and fill in the steps, expected result and actual result. If the panel won't open, send the details you have.
+Check [existing issues](https://github.com/d-edgar/PortalPress-Support/issues?q=is%3Aissue) first. Open **Settings → Report a bug** and copy the template. Paste it into the bug form and fill in the steps, expected result and actual result. If the panel won't open, send the details you have.
 
 **Issues are public.** Remove player names, private messages and account details. Avoid posting full logs or saved settings.
 
