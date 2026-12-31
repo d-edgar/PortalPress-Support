@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Portal Press — Ads for WUBER · Setup &amp; support</title>
-  <meta name="description" content="Compare WUBER fares at your stop, understand the price countdown and post summon ads with your crew in World of Warcraft Forever.">
+  <meta name="description" content="Track summon ads by channel, compare WUBER fares, find riders waiting for a summon and organize your crew in World of Warcraft Forever.">
   <meta name="theme-color" content="#0b0c18">
   <meta property="og:title" content="Portal Press — Ads for WUBER">
-  <meta property="og:description" content="See who else is summoning at your stop and why a lower fare can take up to ten minutes to affect WUBER’s booking order.">
+  <meta property="og:description" content="See which channels still show your old fare, where riders are waiting and who’s missing from your WUBER crew.">
   <meta property="og:image" content="https://d-edgar.github.io/PortalPress-Support/assets/portal.webp">
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="site.css?v=1.2.8">
-  <script src="site.js?v=1.2.8" defer></script>
+  <link rel="stylesheet" href="site.css?v=1.3.0">
+  <script src="site.js?v=1.3.0" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#guide">Skip to setup</a>
@@ -39,34 +39,32 @@
       <div class="wrap">
         <p class="kicker">World of Warcraft Forever</p>
         <h1 id="title">Portal <span>Press</span></h1>
-        <p class="intro">See who else is summoning at your stop, compare fares and post your captain’s WUBER offer from any paired character.</p>
+        <p class="intro">Post your captain’s WUBER offer from any paired character. See which ads need an update and where riders are waiting.</p>
         <div class="actions">
           <a class="button primary" href="#guide">Get started <svg aria-hidden="true"><use href="#arrow"/></svg></a>
           <a class="button" href="https://github.com/d-edgar/PortalPress-Support/issues/new?template=feature.yml"><svg aria-hidden="true"><use href="#idea"/></svg>Request a feature</a>
         </div>
-        <p class="updates"><b>In 1.2.8</b> <a href="#fares">Other drivers &amp; fare countdown</a> <a href="#help">In-game Help</a></p>
+        <p class="updates"><b>New in 1.3.0</b> <a href="#ads">Ad tracking</a> <a href="#alerts">Market alerts</a> <a href="#insights">Favorites</a> <a href="#crews">Crew count</a></p>
       </div>
     </section>
-    <section id="fares" class="wrap split feature" aria-labelledby="fares-title">
+    <section id="ads" class="wrap split feature" aria-labelledby="ads-title">
       <div>
-        <p class="kicker">At your WUBER stop</p>
-        <h2 id="fares-title">Who else is here?</h2>
-        <p>Look below your streak in either view. In this example, Nighthaven has <b>two other drivers</b> and the lowest open fare is <b>2g</b>. Hover over the row to compare prices and see who’s busy.</p>
-        <p>Even a messenger in Stormwind sees the captain’s stop. The count excludes your crew and refreshes every ten seconds from local WUBER listings. Drivers may be on different layers.</p>
-        <h3>Lowering your fare from 3g to 2g</h3>
-        <p><b>Riders can book at 2g</b> as soon as their WUBER receives the change. For riders who saw 3g, <a href="https://github.com/WuberAddon/wuber/blob/1d9f773de3bed4e7eb93f53f5c4fd8fc2a0186f6/Wuber/Net/Beacons.lua#L153-L182">WUBER can still sort your listing at 3g</a> for up to ten minutes.</p>
-        <p>The gold countdown <b class="countdown">Booking order ~8:26</b> estimates the time left. Each rider’s timing can differ. In compact view, look for <b>Sort delay</b>.</p>
-        <h3>Need a reminder in game?</h3>
-        <p>Expand Portal Press and click <a href="#help">Help</a>. It opens to <b>Fares</b>. Choose <b>Insights</b>, <b>Ads</b>, <b>Crew</b> or <b>Replies</b> for quick instructions.</p>
+        <p class="kicker">Ad tracking</p>
+        <h2 id="ads-title">Which ads still say 4g?</h2>
+        <p>Your captain just dropped the Nighthaven fare to <b>3g</b>. An exclamation mark <b class="countdown">(!)</b> flags Services and LFG because your last ad in each channel said <b>4g</b>. Changing destinations also marks old ads.</p>
+        <h3>Gold means ready to update</h3>
+        <p>Hover over Services to compare your last offer with the next message. Click the gold button to post. Wait for the LFG timer to finish before updating that channel. Every ad takes a click.</p>
+        <h3>See today’s count</h3>
+        <p>This character submitted <b>3 ads in Services</b> and <b>15 across all channels</b>. Expand the panel for the total or hover over any channel for both counts. They reset at local midnight and exclude Community drafts and failed submissions.</p>
+        <a class="text-link" href="#fares">How does the fare countdown work? <svg aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
-      <figure class="showcase" id="help">
-        <div class="switch" role="group" aria-label="Compare a price cut and preview in-game Help" aria-controls="fare-preview" hidden>
-          <button aria-pressed="false" data-view="main">Before · 3g</button>
-          <button aria-pressed="true" data-view="fare">After · 2g</button>
-          <button aria-pressed="false" data-view="help">Help</button>
+      <figure class="showcase">
+        <div class="switch" role="group" aria-label="Compare a channel with the full ad panel" aria-controls="ad-preview" hidden>
+          <button aria-pressed="true" data-view="channel">Last ad</button>
+          <button aria-pressed="false" data-view="main">Expanded</button>
         </div>
-        <a href="assets/fare.png?v=1.2.8"><img id="fare-preview" src="assets/fare.png?v=1.2.8" width="480" height="439" alt="The Nighthaven fare and ad now show 2g. The estimated time left for booking order to reflect the new fare is 8 minutes and 26 seconds."></a>
-        <figcaption>Sample listing <span>·</span> Select the image for a larger view</figcaption>
+        <a href="assets/channel.webp?v=1.3.0"><img id="ad-preview" src="assets/channel.webp?v=1.3.0" width="1252" height="936" alt="The Services preview shows the new 3g ad, previous 4g fare, three submissions here and 15 total today."></a>
+        <figcaption>Sample ads <span>·</span> Select the image to enlarge</figcaption>
       </figure>
     </section>
     <section id="guide" class="wrap split feature">
@@ -96,18 +94,37 @@
           </li>
         </ol>
       </div>
-      <div class="showcase" id="compact">
-        <div class="switch" role="group" aria-label="Preview a panel" aria-controls="preview" hidden>
-          <button aria-pressed="true" data-view="main">Expanded</button>
-          <button aria-pressed="false" data-view="compact">Compact</button>
+      <figure class="showcase" id="compact">
+        <div class="switch" role="group" aria-label="Preview the captain’s controls" aria-controls="preview" hidden>
+          <button aria-pressed="true" data-view="compact">Compact</button>
+          <button aria-pressed="false" data-view="main">Expanded</button>
           <button aria-pressed="false" data-view="settings">Settings</button>
           <button aria-pressed="false" data-view="report">Bug report</button>
         </div>
-        <figure>
-          <div class="screen"><img id="preview" src="assets/main.png?v=1.2.8" alt="Expanded captain panel with a 3g fare for Nighthaven, two other drivers and a lowest open fare of 2g above the ad preview and channels." width="480" height="439"></div>
-          <figcaption>Portal Press 1.2.8 <span>·</span> Captain preview with sample data</figcaption>
-        </figure>
+        <a href="assets/compact.webp?v=1.3.0"><img id="preview" loading="lazy" src="assets/compact.webp?v=1.3.0" width="1096" height="936" alt="The compact captain panel shows Nighthaven at 3g, channel timers and three of three crew members present."></a>
+        <figcaption>Captain preview with sample data <span>·</span> Select the image to enlarge</figcaption>
+      </figure>
+    </section>
+    <section id="alerts" class="wrap split feature" aria-labelledby="alerts-title">
+      <div>
+        <p class="kicker">Settings · Notifications</p>
+        <h2 id="alerts-title">Watch for a change</h2>
+        <p>Choose <b>Settings → Notifications</b>, turn on either market alert and click <b>Save</b>. Both start off. Portal Press checks what your character can see, then flags changes in the header. Hover for details.</p>
+        <h3>Competition at your stop</h3>
+        <p>Get a heads-up when another driver opens at your stop or drops below your fare. Here a rival’s fare fell to <b>1g 50s</b>. Your 3g price stays put.</p>
+        <h3>Market opportunities</h3>
+        <p>Get an alert when <b>at least two active wishes</b> share a stop with no visible open or busy driver. Enable <b>Show what riders want</b> in WUBER’s Driving settings to see wishes.</p>
+        <a class="text-link" href="#notifications">How do version reminders work? <svg aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
+      <figure class="showcase">
+        <div class="switch" role="group" aria-label="Preview market alerts and notification settings" aria-controls="alerts-preview" hidden>
+          <button aria-pressed="true" data-view="alert">Lower fare</button>
+          <button aria-pressed="false" data-view="opportunity">Rider wishes</button>
+          <button aria-pressed="false" data-view="notifications">Notifications</button>
+        </div>
+        <a href="assets/alert.webp?v=1.3.0"><img id="alerts-preview" loading="lazy" src="assets/alert.webp?v=1.3.0" width="1096" height="936" alt="The compact panel shows a competing 1g 50s fare below the captain’s 3g offer in Nighthaven."></a>
+        <figcaption>Sample alerts <span>·</span> Select the image to enlarge</figcaption>
+      </figure>
     </section>
     <section id="insights" class="wrap split feature" aria-labelledby="insights-title">
       <div>
@@ -115,11 +132,13 @@
         <h2 id="insights-title">Where should I summon?</h2>
         <p>Click <b>Insights</b> below the channels in <a href="#compact">compact view</a> or at the top of the expanded panel. Captains, messengers and helpers can check the market before opening for rides.</p>
         <h3>Find a gap</h3>
-        <p>In this example, Winterspring has 14 requests and three drivers. Nighthaven has fewer requests, but three active wishes and no driver. That’s why <b>Top picks</b> recommends Nighthaven.</p>
-        <p>Use <b>Demand</b> to see requests from roughly the last hour. <b>Gaps</b> shows active wishes with no visible open or busy driver. <b>Rivals</b> puts the least crowded stops with demand first.</p>
+        <p>Winterspring has 14 requests and three drivers. Everlook has fewer requests, but three active wishes and no visible driver. That makes <b>Everlook</b> the top pick. A fourth wish at Marshal’s Refuge brings the total to <b>four unmet wishes</b>.</p>
+        <p><b>Demand</b> covers roughly the last hour. <b>Gaps</b> includes stops with even one unserved wish. <b>Rivals</b> ranks stops by competition.</p>
+        <h3>Pin your regular stops</h3>
+        <p>Click a destination to pin it above other matching results. Here, Winterspring and Gadgetzan stay handy while Everlook keeps the recommendation. Click the destination again to remove it, or use <b>Favorites</b> when the stop is quiet.</p>
         <h3>Compare potential with earnings</h3>
         <p><b>Value</b> estimates earning potential from rider interest, offers, fares and competing drivers. <b>Earnings</b> shows seven days of recorded trade payments on this WUBER account. Check it on the captain if that’s where you collect gold.</p>
-        <p>Live views refresh every ten seconds while open. Hover over a row in game for details. <b>Back</b> returns to your ads without changing your listing.</p>
+        <p>Live views refresh every ten seconds while open. Hover over a row for details.</p>
         <a class="text-link" href="#market-help">How do I read these numbers? <svg aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
       <figure class="showcase">
@@ -131,19 +150,42 @@
           <button aria-pressed="false" data-view="rivals">Rivals</button>
           <button aria-pressed="false" data-view="earnings">Earnings</button>
         </div>
-        <a href="assets/market.png?v=1.2.8"><img id="market-preview" loading="lazy" src="assets/market.png?v=1.2.8" width="480" height="464" alt="Top picks recommends Nighthaven with three active wishes, no driver and a median offer of 3g."></a>
-        <figcaption>Sample data <span>·</span> Select the image for a larger view</figcaption>
+        <a href="assets/market.webp?v=1.3.0"><img id="market-preview" loading="lazy" src="assets/market.webp?v=1.3.0" width="1584" height="1088" alt="Winterspring and Gadgetzan are pinned. Top picks recommends Everlook with three unmet wishes and no visible driver."></a>
+        <figcaption>Sample data <span>·</span> Select the image to enlarge</figcaption>
+      </figure>
+    </section>
+    <section id="fares" class="wrap split feature" aria-labelledby="fares-title">
+      <div>
+        <p class="kicker">At your WUBER stop</p>
+        <h2 id="fares-title">Who else is here?</h2>
+        <p>Hover over the driver count below your streak. In Nighthaven, one driver is busy and another is open at <b>2g</b>. Your fare is <b>1g higher</b>. The times beside their names tell you when your character last heard each listing.</p>
+        <p>Even a messenger in Stormwind sees the captain’s stop. The count excludes your crew and refreshes every ten seconds from local WUBER listings. Drivers may be on different layers.</p>
+        <h3>Lowering your fare from 3g to 2g</h3>
+        <p><b>Riders can book at 2g</b> as soon as their WUBER receives the change. For riders who saw 3g, <a href="https://github.com/WuberAddon/wuber/blob/1d9f773de3bed4e7eb93f53f5c4fd8fc2a0186f6/Wuber/Net/Beacons.lua#L153-L182">WUBER can still sort your listing at 3g</a> for up to ten minutes.</p>
+        <p>The gold countdown <b class="countdown">Booking order ~10:00</b> estimates the time left. Each rider’s timing can differ. In compact view, look for <b>Sort delay</b>.</p>
+        <h3>Need a reminder in game?</h3>
+        <p>Expand Portal Press and click <a href="#help">Help</a>. It opens to <b>Fares</b>. Choose <b>Insights</b>, <b>Ads</b>, <b>Crew</b> or <b>Replies</b> for quick instructions.</p>
+      </div>
+      <figure class="showcase" id="help">
+        <div class="switch" role="group" aria-label="Compare drivers, a price cut and Help" aria-controls="fare-preview" hidden>
+          <button aria-pressed="true" data-view="drivers">Drivers</button>
+          <button aria-pressed="false" data-view="main">Before · 3g</button>
+          <button aria-pressed="false" data-view="fare">After · 2g</button>
+          <button aria-pressed="false" data-view="help">Help</button>
+        </div>
+        <a href="assets/drivers.webp?v=1.3.0"><img id="fare-preview" loading="lazy" src="assets/drivers.webp?v=1.3.0" width="1252" height="936" alt="Nighthaven has one open driver at 2g and one busy driver at 3g. The last updates arrived 7 and 28 seconds ago."></a>
+        <figcaption>Sample listing <span>·</span> Select the image to enlarge</figcaption>
       </figure>
     </section>
     <section id="crews" class="wrap split feature" aria-labelledby="crew-title">
       <div>
         <p class="kicker">Captain shortcuts</p>
         <h2 id="crew-title">Set up your raid</h2>
-        <p>On your WUBER captain, find <b>Crew</b> and <b>Settings</b> below the channel buttons in compact view or at the top in expanded view. Click either to open the full panel. Use <b>Back</b> to return to your previous view.</p>
+        <p>On the captain, <b>Crew 2/3</b> means two of the three saved members are in your group. Hover to see who’s missing, offline or waiting for promotion. Find <b>Crew</b> below the channels in compact view or at the top in expanded view.</p>
         <ol>
           <li>
             <h3>Save up to eight names</h3>
-            <p>Click <b>Crew</b> and name your group. Choose <b>Pick from WUBER</b> or enter full character names. Leave yourself out and click <b>Save crew</b>. You can use the same crew at any destination.</p>
+            <p>Already grouped? Open <b>Crew → Use current crew</b>. The draft includes grouped WUBER crew members and leaves out riders and the captain. Check the names, name the crew and click <b>Save crew</b>. You can also use <b>Pick from WUBER</b> or type names.</p>
           </li>
           <li>
             <h3>Invite missing → Convert to Raid</h3>
@@ -157,8 +199,12 @@
         <a class="text-link" href="#pairings">How do WUBER pairings work? <svg aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
       <figure class="showcase">
-        <a href="assets/crews.png"><img loading="lazy" src="assets/crews.png" width="480" height="464" alt="Example saved crew with all three members grouped, the raid formed and Promote Crew available"></a>
-        <figcaption>Saved crews <span>·</span> Sample roster</figcaption>
+        <div class="switch" role="group" aria-label="Check attendance and manage saved crews" aria-controls="crew-preview" hidden>
+          <button aria-pressed="true" data-view="readiness">Crew count</button>
+          <button aria-pressed="false" data-view="crews">Saved crews</button>
+        </div>
+        <a href="assets/readiness.webp?v=1.3.0"><img id="crew-preview" loading="lazy" src="assets/readiness.webp?v=1.3.0" width="1252" height="936" alt="Two of three have joined. The Crew tooltip names one missing member and two waiting for promotion."></a>
+        <figcaption>Sample roster <span>·</span> Select the image to enlarge</figcaption>
       </figure>
     </section>
     <section id="windows" class="wrap split feature" aria-labelledby="window-title">
@@ -174,8 +220,12 @@
         <a class="text-link" href="#window-help">What if the panel disappears? <svg aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
       <figure class="showcase">
-        <a href="assets/settings.png?v=1.2.8"><img loading="lazy" src="assets/settings.png?v=1.2.8" width="480" height="614" alt="Captain settings with Match WUBER’s window size and Update notifications enabled below Theme"></a>
-        <figcaption>Settings <span>·</span> Window size and <a href="#notifications">update notifications</a></figcaption>
+        <div class="switch" role="group" aria-label="Compare the docked panel with settings" aria-controls="dock-preview" hidden>
+          <button aria-pressed="true" data-view="beside-WUBER">Mini driver</button>
+          <button aria-pressed="false" data-view="settings">Settings</button>
+        </div>
+        <a href="assets/beside-WUBER.webp?v=1.3.0"><img id="dock-preview" loading="lazy" src="assets/beside-WUBER.webp?v=1.3.0" width="1252" height="936" alt="A sample recreation of the WUBER mini driver panel beside the compact Portal Press channel controls."></a>
+        <figcaption>Recreated mini panel with sample data <span>·</span> Select the image to enlarge</figcaption>
       </figure>
     </section>
     <section id="replies" class="wrap split feature" aria-labelledby="reply-title">
@@ -195,8 +245,8 @@
         <p>Each character answers at most once per rider every two minutes, during a ride or up to two minutes after it ends.</p>
       </div>
       <figure class="showcase">
-        <a href="assets/thanks.png?v=1.2.8"><img loading="lazy" src="assets/thanks.png?v=1.2.8" width="480" height="546" alt="Thank-you replies with the two-second delay, custom phrases and optional endings"></a>
-        <figcaption>Thank-you replies <span>·</span> Default settings</figcaption>
+        <a href="assets/thanks.webp?v=1.3.0"><img id="reply-preview" loading="lazy" src="assets/thanks.webp?v=1.3.0" width="1672" height="1252" alt="Thank-you replies are on with a two-second delay, editable phrases and optional endings."></a>
+        <figcaption>Sample reply settings <span>·</span> Select the image to enlarge</figcaption>
       </figure>
     </section>
     <section id="story" class="wrap split" aria-labelledby="story-title">
@@ -219,6 +269,10 @@
         <a class="text-link" href="https://github.com/d-edgar/PortalPress-Support/issues">Browse existing issues <svg aria-hidden="true"><use href="#out"/></svg></a>
       </div>
       <div class="questions">
+        <details id="ad-history"><summary>Where are my ads from before 1.3.0?</summary>
+          <p>Your crews, channel timers and preferences carry over. Each character starts <a href="#ads">tracking ads</a> with its next submission after the update. The daily counts reset at local midnight. The previous offer stays available for comparison.</p>
+          <p>Counts show what the character submitted. Portal Press can’t tell how many players received an ad. Your counts, favorites and market alerts stay on that character.</p>
+        </details>
         <details id="fare-help"><summary>Can I post while the gold countdown is running?</summary>
           <p>Yes. Check the new fare in your preview. If the channel is ready, you can post. The <a href="#fares">gold countdown</a> only estimates how long WUBER may use the previous price when sorting offers for some riders. Each channel has its own posting timer.</p>
           <p>Portal Press keeps the estimate across a reload. Changing stops or restoring the original fare clears it. WUBER Hour prices are separate.</p>
@@ -228,12 +282,12 @@
         </details>
         <details id="notifications"><summary>How do update notifications work?</summary>
           <p>Starting in <b>1.2.7</b>, Portal Press compares version numbers with other copies in your party, raid or guild. When two different characters report the same newer version, the header shows it in gold and you get a local chat reminder at most once every 24 hours per character.</p>
-          <p>This check shares only the version number. To turn it off for a character, open <a href="#windows">Settings</a>, switch <b>Update notifications</b> off and click <b>Save</b>.</p>
+          <p>This check shares only the version number. To turn it off for a character, open <a href="#alerts">Settings → Notifications</a>, switch <b>Update notifications</b> off and click <b>Save</b>.</p>
           <p>Check <a href="https://www.curseforge.com/wow/addons/portal-press-ads-for-wuber">CurseForge</a> for available releases and install updates there. Portal Press can’t verify release approval or download files. Anyone on 1.2.6 or earlier needs to update through CurseForge before they can receive reminders.</p>
         </details>
         <details id="market-help"><summary>Why do my Market Insights numbers look different?</summary>
           <p>Each character sees the activity WUBER has heard locally. Requests can repeat, and a rider can appear in several columns. A request alone doesn’t tell you if that rider is still waiting. If wishes are off, enable <b>Show what riders want</b> in WUBER’s Driving settings.</p>
-          <p><b>Top picks</b> puts unserved wishes first, then follows WUBER’s demand ranking. <b>Value</b> uses the largest of requests, wishes and queue size, multiplies it by the median rider offer or open fare, then divides by the number of rival drivers plus one. It skips unpriced stops.</p>
+          <p>The <b>Top picks</b> recommendation favors unserved wishes, then follows WUBER’s demand ranking. Pinned stops can appear above it in the table. <b>Value</b> uses the largest of requests, wishes and queue size, multiplies it by the median rider offer or open fare, then divides by the number of rival drivers plus one. It skips unpriced stops.</p>
           <p><b>Earnings</b> refreshes once a minute and respects WUBER’s earnings reset. It includes actual trades, even partial payments, and excludes manual-only entries, gifts and free guild rides. Market and payment figures stay local. Neither view measures net profit per hour.</p>
         </details>
         <details id="shortcuts"><summary>Why don’t I see Crew and Settings in compact view?</summary>

@@ -75,18 +75,20 @@ code {font-family:Consolas,monospace;color:#91ebe3;font-size:.96em}
 #copy-command {gap:6px;min-height:40px;font-size:14px;color:#d5cdff}
 #copy-command:hover,.text-link:hover {color:#fff}
 .showcase {min-width:0;text-align:center;align-self:start;background:radial-gradient(ellipse at center,#3e295f7a,transparent 72%);padding-top:10px}
-.switch {display:inline-flex;padding:5px;gap:4px;background:#151626;border:1px solid var(--line);border-radius:12px;max-width:100%;margin:0 auto 22px}
+.switch {display:inline-flex;flex-wrap:wrap;justify-content:center;padding:5px;gap:4px;background:#151626;border:1px solid var(--line);border-radius:12px;max-width:100%;margin:0 auto 22px}
 .switch button {font-size:14px;font-weight:600;padding:9px 16px;color:var(--muted);border-radius:8px}
 .switch button:hover {color:white;background:#21213a}
 .switch [aria-pressed=true] {background:#3a2b5e;color:#e7d9ff;box-shadow:inset 0 0 0 1px #594483}
-.screen {width:min(480px,100%);aspect-ratio:480/556;margin-inline:auto;display:grid;place-items:center;grid-template:100% / 100%}
-.showcase img {display:block;max-width:100%;height:auto;width:auto;box-shadow:0 22px 50px #03040b80;border-radius:17px}
-#preview {width:100%;max-height:100%;object-fit:contain}
-#preview[data-view=compact] {width:min(210px,55vw,100%)}
+.showcase img {display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 20px 50px #03040b80}
 .feature figure {align-self:center}
-.feature figure > a {display:block;width:fit-content;margin:auto;max-width:100%}
+.feature figure > a {display:grid;align-items:center;border-radius:16px;cursor:zoom-in}
+/* Reserve the tallest preview in each group so the controls stay under the pointer. */
+.switch + a {aspect-ratio:1252/936}
+#guide .switch + a,#alerts .switch + a {aspect-ratio:1096/936}
+#insights .switch + a {aspect-ratio:1584/1088}
+#windows .switch + a {aspect-ratio:1672/1388}
+.feature figure > a:hover img {outline:1px solid #9271ca}
 #insights .switch {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:min(480px,100%)}
-.feature img {width:480px}
 .feature {border-top:1px solid var(--line)}
 .feature h2+p,.feature p+p,.feature div>h3+p {color:var(--muted);margin-top:1em}
 .feature p+h3 {margin-top:24px}
@@ -98,7 +100,7 @@ code {font-family:Consolas,monospace;color:#91ebe3;font-size:.96em}
 .exchange dd {color:var(--purple);margin:0;font-weight:600}
 .exchange dd:last-child {color:var(--mint)}
 @media (min-width:851px) {
-  #fares figure,#insights figure,#windows figure {grid-area:1/1}
+  #ads figure,#alerts figure,#fares figure,#windows figure {grid-area:1/1}
 }
 figcaption {color:#a6a7c1;font-size:13px;margin-top:18px}
 figcaption span {padding:0 6px}
@@ -166,7 +168,7 @@ footer .text-link {font-size:14px}
   .split,#faq {border-top:1px solid var(--line);padding-block:42px;gap:22px}
   ol {margin-top:28px}
   li {padding:0 0 24px 48px}
-  .switch {display:flex;gap:0;justify-content:space-between;padding:4px;width:fit-content}
+  .switch {display:flex;gap:0;justify-content:center;padding:4px;width:fit-content}
   .switch button {font-size:13px;padding:9px 10px}
   summary {font-size:17px}
   .support {padding:26px 23px}
@@ -191,6 +193,5 @@ footer .text-link {font-size:14px}
   .brand {font-size:16px;gap:5px}
   nav .button svg {display:none}
   .switch {display:grid;grid-template-columns:1fr 1fr;width:100%}
-  #help .switch {display:flex}
   .actions .button {width:100%}
 }
