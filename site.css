@@ -95,6 +95,13 @@ code {font-family:Consolas,monospace;color:#91ebe3;font-size:.96em}
 .feature ol {margin-top:30px}
 .feature .text-link {margin-top:20px}
 .countdown {color:#ffcf67;font-variant-numeric:tabular-nums;white-space:nowrap}
+.report-example {min-width:0;padding:clamp(18px,3vw,32px);background:linear-gradient(145deg,#231c38,#131629);border:1px solid #453760;border-radius:16px}
+.report-example figcaption {display:flex;align-items:center;gap:10px;margin:0;font-size:18px;font-weight:650;color:var(--text)}
+.report-example svg {color:var(--purple)}
+.report-example pre {margin:18px 0;padding:16px;background:#0b0c18;border:1px solid var(--line);border-radius:10px;font:14px/1.7 Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+.report-example pre b {color:var(--mint)}
+.report-example strong {color:#ffcf67}
+.report-example p {font-size:15px;color:var(--muted)}
 .exchange {display:grid;grid-template-columns:auto 1fr;gap:10px 22px;align-items:baseline;margin:22px 0 26px;padding:17px 20px;border:1px solid #3b3254;border-radius:12px;background:#19162c}
 .exchange dt {color:var(--muted);font-size:14px}
 .exchange dd {color:var(--purple);margin:0;font-weight:600}

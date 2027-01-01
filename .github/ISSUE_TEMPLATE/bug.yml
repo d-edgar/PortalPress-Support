@@ -13,10 +13,15 @@ body:
     id: report
     attributes:
       label: What happened?
-      description: In Portal Press, open Settings → Report a bug. On a paired messenger or helper, expand the panel first. Copy the template with Ctrl+C or Cmd+C, paste it here and complete the last three lines. If the panel won't open, share what you know.
+      description: |
+        On the affected character, open Settings → Report a bug while the issue is happening. Expand the panel first on a messenger or helper.
+        Copy the template with Ctrl+C or Cmd+C, paste it here and complete the last three lines. In 1.3.1, a failed click stays visible for up to two minutes or until a successful submission.
+        If the panel won't open, share what you know.
       placeholder: |
         Portal Press version, WUBER version and crew role
         WoW Forever version and build
+        Posting status and affected channel, if shown
+        Last attempt, if shown
         Steps to reproduce
         Expected result
         Actual result

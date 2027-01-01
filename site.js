@@ -9,7 +9,6 @@ const descriptions = {
   fare: 'The Nighthaven ad now says 2g. The booking order timer estimates ten minutes and all four channels show a changed offer.',
   help: 'In-game Help explains the price countdown, with tabs for Insights, Ads, Crew and Replies.',
   settings: 'Captain settings include channels, ad text, reply options, window size matching and Notifications.',
-  report: 'A sample bug report lists Portal Press 1.3.0, WUBER 3.0.3, crew role and the Forever build.',
   market: document.querySelector('#market-preview').alt,
   demand: 'Winterspring has 14 requests in about an hour, four queued and three rivals.',
   gaps: 'Four unmet wishes across two stops. Three riders want Everlook and one wants Marshal’s Refuge.',

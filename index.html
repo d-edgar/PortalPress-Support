@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Portal Press — Ads for WUBER · Setup &amp; support</title>
-  <meta name="description" content="Track summon ads by channel, compare WUBER fares, find riders waiting for a summon and organize your crew in World of Warcraft Forever.">
+  <meta name="description" content="Set up Portal Press for WUBER in World of Warcraft Forever. Fix paused ads, compare nearby drivers and choose from 1,000 Banter lines.">
   <meta name="theme-color" content="#0b0c18">
   <meta property="og:title" content="Portal Press — Ads for WUBER">
-  <meta property="og:description" content="See which channels still show your old fare, where riders are waiting and who’s missing from your WUBER crew.">
+  <meta property="og:description" content="Find out why a summon ad is paused, compare WUBER offers at your stop and preview 25 Banter styles in game.">
   <meta property="og:image" content="https://d-edgar.github.io/PortalPress-Support/assets/portal.webp">
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="site.css?v=1.3.0">
-  <script src="site.js?v=1.3.0" defer></script>
+  <link rel="stylesheet" href="site.css?v=1.3.1">
+  <script src="site.js?v=1.3.1" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#guide">Skip to setup</a>
@@ -44,8 +44,41 @@
           <a class="button primary" href="#guide">Get started <svg aria-hidden="true"><use href="#arrow"/></svg></a>
           <a class="button" href="https://github.com/d-edgar/PortalPress-Support/issues/new?template=feature.yml"><svg aria-hidden="true"><use href="#idea"/></svg>Request a feature</a>
         </div>
-        <p class="updates"><b>New in 1.3.0</b> <a href="#ads">Ad tracking</a> <a href="#alerts">Market alerts</a> <a href="#insights">Favorites</a> <a href="#crews">Crew count</a></p>
+        <p class="updates"><b>New in 1.3.1</b> <a href="#posting">Posting help</a> <a href="#fares">Rival counts</a> <a href="#banter">1,000 Banter lines</a> <a href="#support">Bug reports</a></p>
       </div>
+    </section>
+    <section id="posting" class="wrap split feature" aria-labelledby="posting-title">
+      <div>
+        <p class="kicker">Posting help</p>
+        <h2 id="posting-title">Why can’t I post?</h2>
+        <p>Both views show what’s blocking your ad and what to do next. If just one channel is unavailable, hover over its button. You can still use any channel marked ready.</p>
+        <details>
+          <summary>Nearby WUBER helpers (1/2)</summary>
+          <p>Bring a second paired helper close to the captain. Check that both helpers are online and in the captain’s group.</p>
+        </details>
+        <details>
+          <summary>No fresh captain listing</summary>
+          <p>On the captain, check <b>Drive → Sell summons</b> in WUBER. Make sure sales are open and riders can see the listing. On the advertiser, check the <a href="#pairings">crew pairing</a> and wait for the current offer.</p>
+        </details>
+        <details>
+          <summary>Not joined or waiting on a timer</summary>
+          <p>For <b>Not joined</b>, join the channel in WoW or change it under <b>Settings → Channels</b>. A countdown means you can post when that channel’s <a href="#channel-help">timer</a> ends.</p>
+        </details>
+        <a class="text-link" href="#support">Still stuck? Report a bug <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <figure class="report-example" id="report-example">
+        <figcaption><svg aria-hidden="true"><use href="#bug"/></svg> Sample bug report</figcaption>
+        <pre>Portal Press 1.3.1  ·  WUBER 3.0.3  ·  Advertiser
+WoW Forever 1.60.1 (71619)
+<b>Posting: Ready</b>
+LFG - Ready  /  <strong>Trade - Not joined</strong>
+General - Wait 2:14
+
+Steps to reproduce:
+Expected:
+What happened:</pre>
+        <p><b>Ready</b> means at least one channel is available. Here you can post to LFG now, join Trade in town and use General in just over two minutes.</p>
+      </figure>
     </section>
     <section id="ads" class="wrap split feature" aria-labelledby="ads-title">
       <div>
@@ -90,7 +123,7 @@
           </li>
           <li>
             <h3>Preview and post</h3>
-            <p>Hover over a channel to check the exact message, then click once to post. Community opens a draft for you to confirm with Enter.</p>
+            <p>Hover over a channel to check the exact message, then click once to post. Community opens a draft for you to confirm with Enter. If a button is disabled, check <a href="#posting">posting help</a>.</p>
           </li>
         </ol>
       </div>
@@ -99,10 +132,9 @@
           <button aria-pressed="true" data-view="compact">Compact</button>
           <button aria-pressed="false" data-view="main">Expanded</button>
           <button aria-pressed="false" data-view="settings">Settings</button>
-          <button aria-pressed="false" data-view="report">Bug report</button>
         </div>
         <a href="assets/compact.webp?v=1.3.0"><img id="preview" loading="lazy" src="assets/compact.webp?v=1.3.0" width="1096" height="936" alt="The compact captain panel shows Nighthaven at 3g, channel timers and three of three crew members present."></a>
-        <figcaption>Captain preview with sample data <span>·</span> Select the image to enlarge</figcaption>
+        <figcaption>Captain preview with sample data <span>·</span> <a href="#report-example">See a sample bug report</a></figcaption>
       </figure>
     </section>
     <section id="alerts" class="wrap split feature" aria-labelledby="alerts-title">
@@ -111,7 +143,7 @@
         <h2 id="alerts-title">Watch for a change</h2>
         <p>Choose <b>Settings → Notifications</b>, turn on either market alert and click <b>Save</b>. Both start off. Portal Press checks what your character can see, then flags changes in the header. Hover for details.</p>
         <h3>Competition at your stop</h3>
-        <p>Get a heads-up when another driver opens at your stop or drops below your fare. Here a rival’s fare fell to <b>1g 50s</b>. Your 3g price stays put.</p>
+        <p>Get a heads-up when another driver opens at your stop or drops below your fare. Alerts also match a <a href="#fares">stop and its surrounding zone</a>. Here a rival’s fare fell to <b>1g 50s</b>. Your 3g price stays put.</p>
         <h3>Market opportunities</h3>
         <p>Get an alert when <b>at least two active wishes</b> share a stop with no visible open or busy driver. Enable <b>Show what riders want</b> in WUBER’s Driving settings to see wishes.</p>
         <a class="text-link" href="#notifications">How do version reminders work? <svg aria-hidden="true"><use href="#arrow"/></svg></a>
@@ -159,7 +191,8 @@
         <p class="kicker">At your WUBER stop</p>
         <h2 id="fares-title">Who else is here?</h2>
         <p>Hover over the driver count below your streak. In Nighthaven, one driver is busy and another is open at <b>2g</b>. Your fare is <b>1g higher</b>. The times beside their names tell you when your character last heard each listing.</p>
-        <p>Even a messenger in Stormwind sees the captain’s stop. The count excludes your crew and refreshes every ten seconds from local WUBER listings. Drivers may be on different layers.</p>
+        <p>Hover to check the listed destination. At <b>Talonbranch Glade</b>, you’ll also see drivers listing <b>Felwood</b>. Separate towns in the same zone stay distinct. The fare countdown still follows your exact stop.</p>
+        <p>Even a messenger in Stormwind checks the captain’s stop. The count excludes your crew and refreshes every ten seconds from local WUBER listings. Drivers may be on different layers.</p>
         <h3>Lowering your fare from 3g to 2g</h3>
         <p><b>Riders can book at 2g</b> as soon as their WUBER receives the change. For riders who saw 3g, <a href="https://github.com/WuberAddon/wuber/blob/1d9f773de3bed4e7eb93f53f5c4fd8fc2a0186f6/Wuber/Net/Beacons.lua#L153-L182">WUBER can still sort your listing at 3g</a> for up to ten minutes.</p>
         <p>The gold countdown <b class="countdown">Booking order ~10:00</b> estimates the time left. Each rider’s timing can differ. In compact view, look for <b>Sort delay</b>.</p>
@@ -269,6 +302,12 @@
         <a class="text-link" href="https://github.com/d-edgar/PortalPress-Support/issues">Browse existing issues <svg aria-hidden="true"><use href="#out"/></svg></a>
       </div>
       <div class="questions">
+        <details id="banter"><summary>How do I pick a Banter style?</summary>
+          <p>Expand the panel and click the style beside <b>Banter</b>. Scroll through 25 styles and hover for a sample and line count. Pick one to turn Banter on. <b>Reroll</b> previews the next line without posting.</p>
+          <p>The 1,000 unique lines include 18 new warlock puns in <b>Sharp</b>. Each advertiser advances independently. Portal Press staggers starting points to reduce repeats. Picking the same style again keeps your place.</p>
+          <p>Under <b>Christmas</b>, try <b>Christmas Shorts</b> for quick quips or <b>Christmas Dad Jokes</b> for puns like “Santa brings presents. I summon your presence.” <b>Dark Christmas</b>, <b>Christmas Eve</b> and <b>Christmas Day</b> each have their own rotation. Your previous choice carries over.</p>
+          <p>Look under <b>Holidays</b> for New Year’s Eve, Lunar New Year, St. Patrick’s Day, April Fools’ Day, Midsummer and Brewfest.</p>
+        </details>
         <details id="ad-history"><summary>Where are my ads from before 1.3.0?</summary>
           <p>Your crews, channel timers and preferences carry over. Each character starts <a href="#ads">tracking ads</a> with its next submission after the update. The daily counts reset at local midnight. The previous offer stays available for comparison.</p>
           <p>Counts show what the character submitted. Portal Press can’t tell how many players received an ad. Your counts, favorites and market alerts stay on that character.</p>
@@ -278,7 +317,7 @@
           <p>Portal Press keeps the estimate across a reload. Changing stops or restoring the original fare clears it. WUBER Hour prices are separate.</p>
         </details>
         <details><summary>Why can my helper see a driver I can’t?</summary>
-          <p>Each character sees recent listings its own WUBER has received. <b>No rivals seen</b> means this character hasn’t heard another driver at the captain’s stop recently. Hover over the row to compare up to five listings. Portal Press doesn’t save or share other drivers’ names or prices.</p>
+          <p>Each character sees the listings its own WUBER has received. <b>No rivals seen</b> means this character hasn’t heard a recent listing that <a href="#fares">matches the captain’s stop</a>. Hover over the row to compare up to five listings. Portal Press doesn’t save or share other drivers’ names or prices.</p>
         </details>
         <details id="notifications"><summary>How do update notifications work?</summary>
           <p>Starting in <b>1.2.7</b>, Portal Press compares version numbers with other copies in your party, raid or guild. When two different characters report the same newer version, the header shows it in gold and you get a local chat reminder at most once every 24 hours per character.</p>
@@ -306,9 +345,9 @@
           <p>The whole whisper must match a phrase, with or without an optional ending. A second thank-you from the same rider within two minutes stays quiet.</p>
         </details>
         <details><summary>Why are my ads paused?</summary>
-          <p>Hover over a channel to see the reason. Check that the captain leads the group, has an open WUBER offer and has two paired helpers nearby. If the price or destination just changed, wait for the updated offer and check the preview again.</p>
+          <p>In compact view, read the message below the channel buttons. In expanded view, look for <b>How to resume ads</b>. Check the <a href="#posting">common causes</a>. If the price or destination just changed, wait for the updated offer and check the preview again.</p>
         </details>
-        <details><summary>Why can’t I post to a channel?</summary>
+        <details id="channel-help"><summary>Why can’t I post to a channel?</summary>
           <p>Join the channel in WoW and check its name in <b>Settings → Channels</b>. Trade has a one-minute minimum wait. General, LookingForGroup and Services each have a three-minute minimum. Each character has a separate timer for each channel.</p>
           <p>Community and Guild are available to the captain. The Community timer starts when the draft opens. You still need to press Enter to send it.</p>
         </details>
@@ -335,7 +374,8 @@
     <section class="wrap support" id="support">
       <div>
         <h2>Found a bug?</h2>
-        <p>Open <b>Settings → Report a bug</b> and copy the template. Paste it into the form and tell us what happened. If the panel won’t open, share what you know.</p>
+        <p>On the affected character, open <b>Settings → Report a bug</b> while the problem is happening. A failed click stays in the report for up to <b>two minutes</b>. A successful retry clears it sooner.</p>
+        <p>Copy with <b>Ctrl+C</b> or <b>Cmd+C</b>, paste into the form and complete the last three lines. The <a href="#report-example">template</a> includes posting status and available channel details. Nothing is sent automatically. If the panel won’t open, share what you know.</p>
         <p class="privacy">GitHub issues are public. Leave out names, private chat and account details.</p>
       </div>
       <div class="actions">

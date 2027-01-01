@@ -4,14 +4,21 @@ Portal Press helps you advertise your WUBER captain’s live destination and far
 
 [Setup and FAQ](https://d-edgar.github.io/PortalPress-Support/) · [Report a bug](https://github.com/d-edgar/PortalPress-Support/issues/new?template=bug.yml) · [Request a feature](https://github.com/d-edgar/PortalPress-Support/issues/new?template=feature.yml) · [Browse issues](https://github.com/d-edgar/PortalPress-Support/issues)
 
-## New in Portal Press 1.3.0
+## New in Portal Press 1.3.1
+
+- [**Posting help**](https://d-edgar.github.io/PortalPress-Support/#posting) explains why an ad is paused and how to resume. Hover over a disabled channel to check that channel.
+- [**Rival counts and alerts**](https://d-edgar.github.io/PortalPress-Support/#fares) now match a stop with its surrounding zone. A driver at Talonbranch Glade sees Felwood listings. Separate towns stay distinct. The fare countdown still follows the exact stop.
+- [**Banter**](https://d-edgar.github.io/PortalPress-Support/#banter) has 1,000 unique lines across 25 styles, with 18 new Sharp puns, six more holidays and five Christmas rotations grouped together. Scroll and hover to preview a style. Advertisers start at staggered positions to reduce repeats.
+- [**Bug reports**](https://d-edgar.github.io/PortalPress-Support/#report-example) include the posting status, available channel details and the latest failed click. The template leaves out player names, custom channel names, ad text and chat.
+
+## Ad tracking, alerts and crew setup
 
 - [**Ad tracking**](https://d-edgar.github.io/PortalPress-Support/#ads) marks channels where your last ad had a different price or destination. Hover to compare the two offers and check today’s submissions. A gold button means the channel is ready for an updated ad. Posting still takes a click.
 - [**Market alerts**](https://d-edgar.github.io/PortalPress-Support/#alerts) flag changes in competition at your stop or two or more active wishes at a stop with no visible driver. Both alerts start off. Choose **Settings → Notifications** on each character.
 - [**Favorites**](https://d-edgar.github.io/PortalPress-Support/#insights) keep your regular stops near the top of matching results. The recommendation still follows rider demand. **Gaps** includes stops with even one unserved wish.
 - [**Crew count**](https://d-edgar.github.io/PortalPress-Support/#crews) shows how many saved members have joined. Hover for missing names, offline members and promotions. **Use current crew** starts a draft from grouped WUBER crew members.
 
-Saved crews, channel waits and preferences carry over from 1.2.8. Ad tracking starts with the next submission on each character. Counts reset at local midnight and exclude Community drafts and failed submissions.
+Ad tracking starts with the first submission on each character using 1.3.0 or later. Counts reset at local midnight and exclude Community drafts and failed submissions.
 
 [![Portal Press 1.3.0 sample showing the previous fare and daily channel counts](assets/channel.webp)](https://d-edgar.github.io/PortalPress-Support/#ads)
 
@@ -54,7 +61,7 @@ If WUBER minimizes while you’re editing, click the matching shortcut to resume
 
 ## Reporting a problem
 
-Check [existing issues](https://github.com/d-edgar/PortalPress-Support/issues?q=is%3Aissue) first. Open **Settings → Report a bug** and copy the template. Paste it into the bug form and fill in the steps, expected result and actual result. If the panel won't open, send the details you have.
+On the affected character, open **Settings → Report a bug** and copy the template while the issue is happening. A failed click stays in the report for up to two minutes or until a successful submission. Check [existing issues](https://github.com/d-edgar/PortalPress-Support/issues?q=is%3Aissue), paste the report into the matching issue or a [new bug report](https://github.com/d-edgar/PortalPress-Support/issues/new?template=bug.yml) and complete the last three lines. If the panel won't open, send the details you have.
 
 **Issues are public.** Remove player names, private messages and account details. Avoid posting full logs or saved settings.
 
